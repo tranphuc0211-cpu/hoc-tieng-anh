@@ -658,7 +658,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       <div class="view-title">Luyện tập</div>
       <button class="btn btn-soft btn-block say-entry" onclick="openSay(true)"><svg class="ic"><use href="#i-mic"/></svg><span class="say-entry-text">Cụm hôm nay: luyện nói<small id="sayEntryStats"></small></span></button>
       <button class="say-list-link" onclick="openSayList()">Xem danh sách cụm đã luyện</button>
-      <button class="btn btn-soft btn-block say-entry" style="margin-bottom:14px;" onclick="openDlgList()"><svg class="ic"><use href="#i-volume"/></svg><span class="say-entry-text">Hội thoại shadowing<small id="dlgEntryStats"></small></span></button>
+      <button class="btn btn-soft btn-block say-entry" style="margin-bottom:14px;" onclick="openDlgList()"><svg class="ic"><use href="#i-volume"/></svg><span class="say-entry-text">Shadowing: bài mô tả<small id="dlgEntryStats"></small></span></button>
       <div class="card">
         <span class="field-label">Kiểu bài</span>
         <div class="mode-grid" id="quizModeGrid">
@@ -1033,7 +1033,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 <!-- Hội thoại shadowing: danh sách bài và màn luyện một bài (xem phần HỘI THOẠI SHADOWING trong script) -->
 <div class="modal-overlay" id="dlgListOverlay" onclick="if(event.target===this) closeDlgList()">
   <div class="modal">
-    <h3>Hội thoại shadowing</h3>
+    <h3>Shadowing: bài mô tả</h3>
     <p class="muted" style="margin-top:-6px;">Giọng Mỹ, dùng từ vựng của bạn. Chọn một bài để luyện.</p>
     <div id="dlgListBody"></div>
     <div class="modal-actions">
@@ -4039,6 +4039,9 @@ function submitPin(){
    Phát bằng thẻ <audio> dùng chung myAudioEl, mở khoá trong cú chạm như Giọng bạn. File được tải bằng fetch() rồi phát từ
    bộ nhớ: sw.js lưu được bản tải kiểu này (thẻ <audio> tự tải từng khúc thì không), nên đã mở bài một lần là lúc mất mạng
    vẫn nghe được.
+   Từ 2026-11-13 các bài là bài MÔ TẢ một người nói (anh Phúc: thay hẳn hội thoại): speakers có một người, mỗi phần tử
+   của lines là một đoạn văn; bài một người thì không hiện nhãn tên ở đầu đoạn. Mã bài mới, nên số lượt của bài hội
+   thoại cũ vẫn nằm trong máy/cloud nhưng không được đếm (renderDlgEntry chỉ cộng các bài đang có).
    Tiến độ: nghe hết cả bài (từ câu đầu) là 1 lượt, cộng vào {l, r, s} của bài theo chế độ. Lưu trên máy (DLG_PROGRESS_KEY)
    và đồng bộ qua learningApp/hoangphuc_progress, trường dlg[mã máy][mã bài]: mỗi máy chỉ ghi phần của mình, số hiện ra
    là cộng các máy. Cần quy tắc Firestore cho trường dlg; chưa triển khai thì lần ghi đó bị từ chối, số trên máy vẫn đúng.
@@ -4049,7 +4052,7 @@ const DLG_MODE_KEY = 'tkmb_dlg_mode';
 const DLG_SLOW = 0.85;
 const DLG_MODES = {listen: 'Nghe cả bài', repeat: 'Lặp lại', shadow: 'Shadow'};
 const DLG_HINTS = {
-  listen: 'Nghe cả bài, mắt theo dõi lời thoại: chữ đậm là chỗ nhấn, mũi tên là lên/xuống giọng.',
+  listen: 'Nghe cả bài, mắt theo dõi bài đọc: chữ đậm là chỗ nhấn, mũi tên là lên/xuống giọng.',
   repeat: 'App đọc chậm từng câu rồi dừng để bạn nhắc lại. Bấm một câu để chọn, bấm Đọc theo để ghi âm và so với giọng chuẩn.',
   shadow: 'Nói cùng lúc với người đọc, không đợi họ nói xong. Quen rồi thì bấm Ẩn chữ để luyện bằng tai.',
 };
@@ -4132,17 +4135,18 @@ function dlgReconcilePatch(all){
 function renderDlgEntry(){
   const el = document.getElementById('dlgEntryStats');
   if(!el) return;
-  const ids = Object.keys({...dlgMine(), ...dlgOthers});
+  if(!dlgLessons){ el.textContent = 'Nghe, nhắc lại và nói theo bài mô tả giọng Mỹ'; dlgLoad().then(renderDlgEntry, ()=>{}); return; }
+  const ids = dlgLessons.map(L=>L.id);
   const n = ids.reduce((a, id)=>a + dlgTotal(dlgStats(id)), 0);
-  el.textContent = n ? `Đã luyện ${n} lượt` + (dlgLessons ? ` · ${dlgLessons.length} bài` : '')
-                     : 'Nghe, nhắc lại và nói theo hội thoại giọng Mỹ';
+  el.textContent = n ? `Đã luyện ${n} lượt · ${dlgLessons.length} bài`
+                     : 'Nghe, nhắc lại và nói theo bài mô tả giọng Mỹ';
 }
 function openDlgList(){
   const body = document.getElementById('dlgListBody');
   if(!dlgLessons) body.innerHTML = '<p class="muted">Đang tải danh sách bài...</p>';
   document.getElementById('dlgListOverlay').classList.add('show');
   dlgLoad().then(renderDlgList, ()=>{
-    body.innerHTML = '<p class="muted">Chưa tải được bài hội thoại. Lần đầu cần có mạng, hãy thử lại sau.</p>';
+    body.innerHTML = '<p class="muted">Chưa tải được bài. Lần đầu cần có mạng, hãy thử lại sau.</p>';
   });
 }
 function closeDlgList(){ document.getElementById('dlgListOverlay').classList.remove('show'); }
@@ -4195,11 +4199,11 @@ function dlgMarkHtml(m){
   }).join('');
 }
 function renderDlgLines(){
-  const L = dlgLesson, keys = Object.keys(L.speakers || {});
+  const L = dlgLesson, keys = Object.keys(L.speakers || {}), solo = keys.length < 2;
   let k = 0;
   const el = document.getElementById('dlgLines');
   el.innerHTML = L.lines.map(ln=>`<div class="dlg-line${keys.indexOf(ln.who) === 1 ? ' b' : ''}">
-      <span class="dlg-who">${escapeHtml((L.speakers || {})[ln.who] || ln.who)}</span>
+      ${solo ? '' : `<span class="dlg-who">${escapeHtml((L.speakers || {})[ln.who] || ln.who)}</span>`}
       <div class="dlg-text">${ln.s.map(s=>`<span class="dlg-s" data-k="${k++}">${dlgMarkHtml(s.m)}</span>`).join(' <span class="dlg-p">//</span> ')}</div>
     </div>`).join('');
   el.classList.toggle('hide-text', dlgHide);
@@ -4282,7 +4286,7 @@ function dlgStart(from, to, mode){
         gap = x.s.d / rate * 1200 + 1000;              // dài hơn câu vừa nghe 20%, cộng 1 giây
         dlgCur = -1; dlgHighlight();
         setDlgStatus('Đến lượt bạn nhắc lại...');
-      } else gap = i + 1 >= to ? 0 : dlgFlat[i + 1].li === x.li ? 350 : 700;   // nghỉ ngắn trong lượt lời, dài hơn khi đổi người
+      } else gap = i + 1 >= to ? 0 : dlgFlat[i + 1].li === x.li ? 350 : 700;   // nghỉ ngắn trong một lượt lời / đoạn văn, dài hơn khi đổi người / sang đoạn mới
       dlgTimer = setTimeout(()=>step(i + 1), gap);
     });
   };
