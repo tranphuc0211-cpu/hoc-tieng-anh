@@ -332,6 +332,371 @@
      ]
     }
    ]
+  },
+  {
+   "id": "food-three-regions",
+   "topic": "Ẩm thực",
+   "title": "Food across Vietnam",
+   "desc": "Mô tả và so sánh: Emma, sống ở Sài Gòn đã ba năm, giới thiệu món ăn ba miền Bắc, Trung, Nam.",
+   "speakers": {
+    "EMMA": "Emma"
+   },
+   "lines": [
+    {
+     "who": "EMMA",
+     "s": [
+      {
+       "m": "Vietnamese food is **ver**y **dif**ferent / from one {**re**gion|Region} to an**oth**er. ↘",
+       "t": "Vietnamese food is very different from one region to another.",
+       "a": "dialogues/food-three-regions/01.mp3",
+       "d": 3.9
+      },
+      {
+       "m": "The {**cli**mate|climate} changes a **lot** / from **north** to **south**, ↗ / and so does the **cook**ing. ↘",
+       "t": "The climate changes a lot from north to south, and so does the cooking.",
+       "a": "dialogues/food-three-regions/02.mp3",
+       "d": 4.07
+      }
+     ]
+    },
+    {
+     "who": "EMMA",
+     "s": [
+      {
+       "m": "In the {**north**ern **re**gions|northern regions}, ↗ / the food is {**mild**er|milder}, ↗ / with **few**er **spic**es. ↘",
+       "t": "In the northern regions, the food is milder, with fewer spices.",
+       "a": "dialogues/food-three-regions/03.mp3",
+       "d": 4.02
+      },
+      {
+       "m": "A **pop**ular **break**fast there / is {**stick**y **rice**|sticky rice} / with {**green on**ions|green onions}. ↘",
+       "t": "A popular breakfast there is sticky rice with green onions.",
+       "a": "dialogues/food-three-regions/04.mp3",
+       "d": 3.48
+      },
+      {
+       "m": "Food from the {**cen**tral **re**gions|center regions} / {is **known** to be **spic**ier|is known to be spicier}. ↘",
+       "t": "Food from the central regions is known to be spicier.",
+       "a": "dialogues/food-three-regions/05.mp3",
+       "d": 3.31
+      },
+      {
+       "m": "The **first** time I tried it, ↗ / I could {**bare**ly|barely} **fin**ish my **bowl**! ↘",
+       "t": "The first time I tried it, I could barely finish my bowl!",
+       "a": "dialogues/food-three-regions/06.mp3",
+       "d": 3.32
+      }
+     ]
+    },
+    {
+     "who": "EMMA",
+     "s": [
+      {
+       "m": "In the {**south**ern **re**gions|southern regions}, ↗ / dishes are **sweet**er, ↗ / and there's a **huge** {va**ri**ety|variety} of **fruit**. ↘",
+       "t": "In the southern regions, dishes are sweeter, and there's a huge variety of fruit.",
+       "a": "dialogues/food-three-regions/07.mp3",
+       "d": 4.89
+      },
+      {
+       "m": "My **fa**vorite is {**grilled pork**|Grill pork} / with {**ver**micelli **noo**dles|vermicelli noodles}, ↗ / {**mint**|mint}, ↗ / and **sweet** {**fish** sauce|fish sauce}. ↘",
+       "t": "My favorite is grilled pork with vermicelli noodles, mint, and sweet fish sauce.",
+       "a": "dialogues/food-three-regions/08.mp3",
+       "d": 5.2
+      },
+      {
+       "m": "At **home**, ↗ / most **fam**ilies cook by {**boil**ing|boiling} or {**steam**ing|steaming}, ↗ / not **fry**ing. ↘",
+       "t": "At home, most families cook by boiling or steaming, not frying.",
+       "a": "dialogues/food-three-regions/09.mp3",
+       "d": 4.34
+      }
+     ]
+    },
+    {
+     "who": "EMMA",
+     "s": [
+      {
+       "m": "{How**ev**er|However}, ↗ / wherever you **go**, ↗ / the food is **fresh** / and **real**ly {ap**peal**ing|appealing}. ↘",
+       "t": "However, wherever you go, the food is fresh and really appealing.",
+       "a": "dialogues/food-three-regions/10.mp3",
+       "d": 3.91
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work-recyclable-pouch",
+   "topic": "Công việc",
+   "title": "A recyclable pouch",
+   "desc": "Mô tả sản phẩm: Sarah, kỹ sư bao bì, giới thiệu túi snack đơn vật liệu dễ tái chế tại một hội nghị.",
+   "speakers": {
+    "SARAH": "Sarah"
+   },
+   "lines": [
+    {
+     "who": "SARAH",
+     "s": [
+      {
+       "m": "At this year's packaging {**con**ference|conference}, ↗ / I'd like to show you our **new** re**cy**clable **pouch**. ↘",
+       "t": "At this year's packaging conference, I'd like to show you our new recyclable pouch.",
+       "a": "dialogues/work-recyclable-pouch/01.mp3",
+       "d": 4.65
+      },
+      {
+       "m": "Our **cus**tomers {re**quire**|require} packaging that is **eas**ier to re**cy**cle, ↗ / and the {**in**dustry|industry} is **chang**ing **fast**. ↘",
+       "t": "Our customers require packaging that is easier to recycle, and the industry is changing fast.",
+       "a": "dialogues/work-recyclable-pouch/02.mp3",
+       "d": 5.81
+      }
+     ]
+    },
+    {
+     "who": "SARAH",
+     "s": [
+      {
+       "m": "So we de**signed** a {**mon**o-ma**te**rial **struc**ture|mono-material structure}, ↗ / made from **on**ly **one** kind of **plas**tic. ↘",
+       "t": "So we designed a mono-material structure, made from only one kind of plastic.",
+       "a": "dialogues/work-recyclable-pouch/03.mp3",
+       "d": 4.81
+      },
+      {
+       "m": "The **hard**est part was the {**mois**ture **bar**rier|moisture barrier (WVTR)}, ↗ / because **snacks** go **stale** very **quick**ly. ↘",
+       "t": "The hardest part was the moisture barrier, because snacks go stale very quickly.",
+       "a": "dialogues/work-recyclable-pouch/04.mp3",
+       "d": 4.36
+      },
+      {
+       "m": "After **ma**ny **tests**, ↗ / we kept the **same** {**shelf** life|shelf life}: ↗ / **nine months**. ↘",
+       "t": "After many tests, we kept the same shelf life: nine months.",
+       "a": "dialogues/work-recyclable-pouch/05.mp3",
+       "d": 3.65
+      }
+     ]
+    },
+    {
+     "who": "SARAH",
+     "s": [
+      {
+       "m": "On the **press**, ↗ / we ad**just**ed the {**blade an**gle|blade angle} / to keep the **ink lay**er **e**ven. ↘",
+       "t": "On the press, we adjusted the blade angle to keep the ink layer even.",
+       "a": "dialogues/work-recyclable-pouch/06.mp3",
+       "d": 4.1
+      },
+      {
+       "m": "On the **pouch** machine, ↗ / we **keep** the **set**tings in the {**job mem**ory|recipe / job memory}, ↗ / so the **next** run starts **fast**er. ↘",
+       "t": "On the pouch machine, we keep the settings in the job memory, so the next run starts faster.",
+       "a": "dialogues/work-recyclable-pouch/07.mp3",
+       "d": 5.37
+      },
+      {
+       "m": "This film is **soft**er, ↗ / so we **check** the {**seal** in**teg**rity|seal integrity} / of **ev**ery **batch**, ↗ / and we do {one hundred **per**cent in**spec**tion|100% inspection} / with a **cam**era. ↘",
+       "t": "This film is softer, so we check the seal integrity of every batch, and we do one hundred percent inspection with a camera.",
+       "a": "dialogues/work-recyclable-pouch/08.mp3",
+       "d": 7.3
+      }
+     ]
+    },
+    {
+     "who": "SARAH",
+     "s": [
+      {
+       "m": "Our {a**nal**ysis|Analysis} shows a {sig**nif**icant|significant} **cut** / in our {**an**nual|annual} **waste**. ↘",
+       "t": "Our analysis shows a significant cut in our annual waste.",
+       "a": "dialogues/work-recyclable-pouch/09.mp3",
+       "d": 3.49
+      },
+      {
+       "m": "We be**lieve** this pouch has **great** {po**ten**tial|potential}, ↗ / and we're **hap**py to **send** you **sam**ples. ↘",
+       "t": "We believe this pouch has great potential, and we're happy to send you samples.",
+       "a": "dialogues/work-recyclable-pouch/10.mp3",
+       "d": 4.33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel-hue-rainy-day",
+   "topic": "Du lịch",
+   "title": "A rainy day in Hue",
+   "desc": "Kể trải nghiệm (kiểu IELTS Part 2): Anna kể một ngày mưa ở Huế, từ Đại Nội đến chuyến thuyền trên sông Hương.",
+   "speakers": {
+    "ANNA": "Anna"
+   },
+   "lines": [
+    {
+     "who": "ANNA",
+     "s": [
+      {
+       "m": "I'd like to **talk** about a **day** in **Hue**, ↗ / the **old roy**al **cap**ital of **Viet**nam. ↘",
+       "t": "I'd like to talk about a day in Hue, the old royal capital of Vietnam.",
+       "a": "dialogues/travel-hue-rainy-day/01.mp3",
+       "d": 4.31
+      },
+      {
+       "m": "The morning we ar**rived**, ↗ / it was {**fog**gy|foggy} and {**cloud**y|cloudy}, ↗ / and the **air** felt **cool**. ↘",
+       "t": "The morning we arrived, it was foggy and cloudy, and the air felt cool.",
+       "a": "dialogues/travel-hue-rainy-day/02.mp3",
+       "d": 4.29
+      }
+     ]
+    },
+    {
+     "who": "ANNA",
+     "s": [
+      {
+       "m": "We **start**ed at the **Im**perial **Cit**y, ↗ / an **old** {**pal**ace|palace} with **huge** {**arch**ways|archways}. ↘",
+       "t": "We started at the Imperial City, an old palace with huge archways.",
+       "a": "dialogues/travel-hue-rainy-day/03.mp3",
+       "d": 4.22
+      },
+      {
+       "m": "I **loved** the {**roof or**naments|roof ornaments}: ↗ / **drag**ons made of **col**orful **glass** and **por**celain. ↘",
+       "t": "I loved the roof ornaments: dragons made of colorful glass and porcelain.",
+       "a": "dialogues/travel-hue-rainy-day/04.mp3",
+       "d": 4.69
+      }
+     ]
+    },
+    {
+     "who": "ANNA",
+     "s": [
+      {
+       "m": "In the after**noon**, ↗ / we took a **boat** from {the **wood**en **pier**|the wooden pier} / along the **Per**fume **Riv**er. ↘",
+       "t": "In the afternoon, we took a boat from the wooden pier along the Perfume River.",
+       "a": "dialogues/travel-hue-rainy-day/05.mp3",
+       "d": 4.38
+      },
+      {
+       "m": "Every**one** had to wear a {**life jack**et|Life jacket}, ↗ / because it was **pret**ty {**wind**y|windy} on the **wa**ter. ↘",
+       "t": "Everyone had to wear a life jacket, because it was pretty windy on the water.",
+       "a": "dialogues/travel-hue-rainy-day/06.mp3",
+       "d": 4.24
+      },
+      {
+       "m": "At an **old pa**goda on the **hill**, ↗ / the air smelled of {**in**cense **sticks**|incense sticks}, ↗ / and the **bell** sounded **deep** and {**res**onant|resonant}. ↘",
+       "t": "At an old pagoda on the hill, the air smelled of incense sticks, and the bell sounded deep and resonant.",
+       "a": "dialogues/travel-hue-rainy-day/07.mp3",
+       "d": 6.29
+      },
+      {
+       "m": "Then it **start**ed {**rain**ing|raining}, ↗ / so we **wait**ed in**side**, / next to a **lit**tle {**can**dle|candle}. ↘",
+       "t": "Then it started raining, so we waited inside, next to a little candle.",
+       "a": "dialogues/travel-hue-rainy-day/08.mp3",
+       "d": 4.1
+      }
+     ]
+    },
+    {
+     "who": "ANNA",
+     "s": [
+      {
+       "m": "It was an {un**u**sual|unusual} trip, ↗ / but **one** of the **best** I've ever **had**. ↘",
+       "t": "It was an unusual trip, but one of the best I've ever had.",
+       "a": "dialogues/travel-hue-rainy-day/09.mp3",
+       "d": 3.53
+      },
+      {
+       "m": "I'd **love** to go **back** / when it's {**sun**ny|sunny}. ↘",
+       "t": "I'd love to go back when it's sunny.",
+       "a": "dialogues/travel-hue-rainy-day/10.mp3",
+       "d": 1.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "life-english-busy-job",
+   "topic": "Đời sống",
+   "title": "English with a busy job",
+   "desc": "Kể trải nghiệm: Mike kể cách anh vẫn học tiếng Anh mỗi ngày dù công việc rất bận.",
+   "speakers": {
+    "MIKE": "Mike"
+   },
+   "lines": [
+    {
+     "who": "MIKE",
+     "s": [
+      {
+       "m": "I'd like to **talk** about **how** I learn **Eng**lish / with a **full**-time **job**. ↘",
+       "t": "I'd like to talk about how I learn English with a full-time job.",
+       "a": "dialogues/life-english-busy-job/01.mp3",
+       "d": 3.61
+      },
+      {
+       "m": "{**Nor**mally|normally}, ↗ / I work **ten hours** a day, ↗ / so I used to **tell** myself / that {I had **no** time|I have no time}. ↘",
+       "t": "Normally, I work ten hours a day, so I used to tell myself that I had no time.",
+       "a": "dialogues/life-english-busy-job/02.mp3",
+       "d": 5.46
+      },
+      {
+       "m": "{Due to the **heav**y **work**load|due to heavy workload}, ↗ / I was {**get**ting ex**haust**ed|Getting exhausted}, ↗ / and I **stopped** studying for **months**. ↘",
+       "t": "Due to the heavy workload, I was getting exhausted, and I stopped studying for months.",
+       "a": "dialogues/life-english-busy-job/03.mp3",
+       "d": 5.37
+      }
+     ]
+    },
+    {
+     "who": "MIKE",
+     "s": [
+      {
+       "m": "But {**not** being **a**ble to|not being able to} under**stand** my **cus**tomers / was **real**ly em**bar**rassing. ↘",
+       "t": "But not being able to understand my customers was really embarrassing.",
+       "a": "dialogues/life-english-busy-job/04.mp3",
+       "d": 4.45
+      },
+      {
+       "m": "{Be**cause** of **that**|because of that}, ↗ / I de**cid**ed to study for just **fif**teen **min**utes / every **morn**ing. ↘",
+       "t": "Because of that, I decided to study for just fifteen minutes every morning.",
+       "a": "dialogues/life-english-busy-job/05.mp3",
+       "d": 4.54
+      },
+      {
+       "m": "I **fo**cus on {re**cep**tive **skills**|Receptive skills} **first**: ↗ / **lis**tening and **read**ing. ↘",
+       "t": "I focus on receptive skills first: listening and reading.",
+       "a": "dialogues/life-english-busy-job/06.mp3",
+       "d": 3.98
+      },
+      {
+       "m": "**Shad**owing helps me {com**pre**hend|comprehend} **na**tive speakers / at **nor**mal **speed**. ↘",
+       "t": "Shadowing helps me comprehend native speakers at normal speed.",
+       "a": "dialogues/life-english-busy-job/07.mp3",
+       "d": 4.09
+      },
+      {
+       "m": "It also {**keeps** my **brain**|Keep my brain} **ac**tive, ↗ / and {**boosts** my **en**ergy|Boost my energy} / before **work**. ↘",
+       "t": "It also keeps my brain active, and boosts my energy before work.",
+       "a": "dialogues/life-english-busy-job/08.mp3",
+       "d": 4.67
+      }
+     ]
+    },
+    {
+     "who": "MIKE",
+     "s": [
+      {
+       "m": "{I'm at the **point**|I'm at the point} / where I can **fol**low **most** meetings in **Eng**lish. ↘",
+       "t": "I'm at the point where I can follow most meetings in English.",
+       "a": "dialogues/life-english-busy-job/09.mp3",
+       "d": 3.35
+      },
+      {
+       "m": "My **goal** is to pass an {in**ter**mediate|intermediate} {e**xam**|exam} / by the **end** of next **year**. ↘",
+       "t": "My goal is to pass an intermediate exam by the end of next year.",
+       "a": "dialogues/life-english-busy-job/10.mp3",
+       "d": 4.54
+      },
+      {
+       "m": "{**That** about **sums** it up|That about sums up}. ↘",
+       "t": "That about sums it up.",
+       "a": "dialogues/life-english-busy-job/11.mp3",
+       "d": 1.46
+      }
+     ]
+    }
+   ]
   }
  ]
 }
