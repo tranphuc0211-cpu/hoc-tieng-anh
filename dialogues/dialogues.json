@@ -2,28 +2,12 @@
  "v": 2,
  "voices": [
   {
-   "id": "af_heart",
-   "name": "Nữ, Mỹ (Heart)"
-  },
-  {
    "id": "af_bella",
    "name": "Nữ, Mỹ (Bella)"
   },
   {
    "id": "am_michael",
    "name": "Nam, Mỹ (Michael)"
-  },
-  {
-   "id": "am_fenrir",
-   "name": "Nam, Mỹ (Fenrir)"
-  },
-  {
-   "id": "bf_emma",
-   "name": "Nữ, Anh (Emma)"
-  },
-  {
-   "id": "bm_george",
-   "name": "Nam, Anh (George)"
   }
  ],
  "lessons": [
@@ -46,10 +30,6 @@
        "a": "dialogues/life-favorite-room/af_bella/01.mp3",
        "d": 3.84,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/01.mp3",
-         "d": 3.67
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/01.mp3",
          "d": 3.84
@@ -57,18 +37,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/01.mp3",
          "d": 4.08
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/01.mp3",
-         "d": 3.99
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/01.mp3",
-         "d": 3.81
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/01.mp3",
-         "d": 4.25
         }
        }
       },
@@ -78,10 +46,6 @@
        "a": "dialogues/life-favorite-room/af_bella/02.mp3",
        "d": 2.25,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/02.mp3",
-         "d": 2.29
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/02.mp3",
          "d": 2.25
@@ -89,18 +53,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/02.mp3",
          "d": 2.37
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/02.mp3",
-         "d": 2.19
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/02.mp3",
-         "d": 2.44
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/02.mp3",
-         "d": 2.83
         }
        }
       }
@@ -115,10 +67,6 @@
        "a": "dialogues/life-favorite-room/af_bella/03.mp3",
        "d": 4.37,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/03.mp3",
-         "d": 4.32
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/03.mp3",
          "d": 4.37
@@ -126,18 +74,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/03.mp3",
          "d": 4.73
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/03.mp3",
-         "d": 4.59
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/03.mp3",
-         "d": 4.16
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/03.mp3",
-         "d": 4.72
         }
        }
       },
@@ -147,10 +83,6 @@
        "a": "dialogues/life-favorite-room/af_bella/04.mp3",
        "d": 2.9,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/04.mp3",
-         "d": 2.9
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/04.mp3",
          "d": 2.9
@@ -158,18 +90,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/04.mp3",
          "d": 3.18
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/04.mp3",
-         "d": 3.07
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/04.mp3",
-         "d": 3.03
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/04.mp3",
-         "d": 3.55
         }
        }
       },
@@ -179,10 +99,6 @@
        "a": "dialogues/life-favorite-room/af_bella/05.mp3",
        "d": 4.26,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/05.mp3",
-         "d": 4.25
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/05.mp3",
          "d": 4.26
@@ -190,18 +106,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/05.mp3",
          "d": 4.75
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/05.mp3",
-         "d": 4.54
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/05.mp3",
-         "d": 4.13
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/05.mp3",
-         "d": 4.73
         }
        }
       },
@@ -211,10 +115,6 @@
        "a": "dialogues/life-favorite-room/af_bella/06.mp3",
        "d": 3.68,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/06.mp3",
-         "d": 3.66
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/06.mp3",
          "d": 3.68
@@ -222,18 +122,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/06.mp3",
          "d": 4.09
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/06.mp3",
-         "d": 3.95
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/06.mp3",
-         "d": 3.62
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/06.mp3",
-         "d": 4.21
         }
        }
       }
@@ -248,10 +136,6 @@
        "a": "dialogues/life-favorite-room/af_bella/07.mp3",
        "d": 4.05,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/07.mp3",
-         "d": 4.03
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/07.mp3",
          "d": 4.05
@@ -259,18 +143,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/07.mp3",
          "d": 4.47
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/07.mp3",
-         "d": 4.3
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/07.mp3",
-         "d": 4.07
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/07.mp3",
-         "d": 4.64
         }
        }
       },
@@ -280,10 +152,6 @@
        "a": "dialogues/life-favorite-room/af_bella/08.mp3",
        "d": 3.35,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/08.mp3",
-         "d": 3.28
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/08.mp3",
          "d": 3.35
@@ -291,18 +159,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/08.mp3",
          "d": 3.74
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/08.mp3",
-         "d": 3.52
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/08.mp3",
-         "d": 3.31
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/08.mp3",
-         "d": 3.75
         }
        }
       },
@@ -312,10 +168,6 @@
        "a": "dialogues/life-favorite-room/af_bella/09.mp3",
        "d": 2.65,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-favorite-room/af_heart/09.mp3",
-         "d": 2.62
-        },
         "af_bella": {
          "a": "dialogues/life-favorite-room/af_bella/09.mp3",
          "d": 2.65
@@ -323,18 +175,6 @@
         "am_michael": {
          "a": "dialogues/life-favorite-room/am_michael/09.mp3",
          "d": 2.85
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-favorite-room/am_fenrir/09.mp3",
-         "d": 2.56
-        },
-        "bf_emma": {
-         "a": "dialogues/life-favorite-room/bf_emma/09.mp3",
-         "d": 2.74
-        },
-        "bm_george": {
-         "a": "dialogues/life-favorite-room/bm_george/09.mp3",
-         "d": 3.05
         }
        }
       }
@@ -361,10 +201,6 @@
        "a": "dialogues/work-pouch-process/am_michael/01.mp3",
        "d": 3.27,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/01.mp3",
-         "d": 3.03
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/01.mp3",
          "d": 2.99
@@ -372,18 +208,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/01.mp3",
          "d": 3.27
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/01.mp3",
-         "d": 3.09
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/01.mp3",
-         "d": 3.14
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/01.mp3",
-         "d": 3.53
         }
        }
       },
@@ -393,10 +217,6 @@
        "a": "dialogues/work-pouch-process/am_michael/02.mp3",
        "d": 4.25,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/02.mp3",
-         "d": 3.9
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/02.mp3",
          "d": 4.04
@@ -404,18 +224,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/02.mp3",
          "d": 4.25
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/02.mp3",
-         "d": 4.1
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/02.mp3",
-         "d": 3.85
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/02.mp3",
-         "d": 4.4
         }
        }
       },
@@ -425,10 +233,6 @@
        "a": "dialogues/work-pouch-process/am_michael/03.mp3",
        "d": 4.83,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/03.mp3",
-         "d": 4.36
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/03.mp3",
          "d": 4.49
@@ -436,18 +240,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/03.mp3",
          "d": 4.83
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/03.mp3",
-         "d": 4.59
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/03.mp3",
-         "d": 4.34
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/03.mp3",
-         "d": 4.9
         }
        }
       }
@@ -462,10 +254,6 @@
        "a": "dialogues/work-pouch-process/am_michael/04.mp3",
        "d": 3.85,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/04.mp3",
-         "d": 3.48
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/04.mp3",
          "d": 3.56
@@ -473,18 +261,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/04.mp3",
          "d": 3.85
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/04.mp3",
-         "d": 3.47
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/04.mp3",
-         "d": 3.5
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/04.mp3",
-         "d": 3.93
         }
        }
       },
@@ -494,10 +270,6 @@
        "a": "dialogues/work-pouch-process/am_michael/05.mp3",
        "d": 4.55,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/05.mp3",
-         "d": 4.0
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/05.mp3",
          "d": 4.18
@@ -505,18 +277,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/05.mp3",
          "d": 4.55
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/05.mp3",
-         "d": 4.38
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/05.mp3",
-         "d": 4.09
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/05.mp3",
-         "d": 4.64
         }
        }
       },
@@ -526,10 +286,6 @@
        "a": "dialogues/work-pouch-process/am_michael/06.mp3",
        "d": 5.46,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/06.mp3",
-         "d": 4.85
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/06.mp3",
          "d": 5.17
@@ -537,18 +293,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/06.mp3",
          "d": 5.46
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/06.mp3",
-         "d": 5.21
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/06.mp3",
-         "d": 4.9
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/06.mp3",
-         "d": 5.44
         }
        }
       },
@@ -558,10 +302,6 @@
        "a": "dialogues/work-pouch-process/am_michael/07.mp3",
        "d": 3.26,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/07.mp3",
-         "d": 3.02
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/07.mp3",
          "d": 3.17
@@ -569,18 +309,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/07.mp3",
          "d": 3.26
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/07.mp3",
-         "d": 3.27
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/07.mp3",
-         "d": 3.1
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/07.mp3",
-         "d": 3.53
         }
        }
       }
@@ -595,10 +323,6 @@
        "a": "dialogues/work-pouch-process/am_michael/08.mp3",
        "d": 3.78,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/08.mp3",
-         "d": 3.53
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/08.mp3",
          "d": 3.67
@@ -606,18 +330,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/08.mp3",
          "d": 3.78
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/08.mp3",
-         "d": 3.57
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/08.mp3",
-         "d": 3.55
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/08.mp3",
-         "d": 4.38
         }
        }
       },
@@ -627,10 +339,6 @@
        "a": "dialogues/work-pouch-process/am_michael/09.mp3",
        "d": 4.0,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/09.mp3",
-         "d": 3.42
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/09.mp3",
          "d": 3.59
@@ -638,18 +346,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/09.mp3",
          "d": 4.0
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/09.mp3",
-         "d": 3.73
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/09.mp3",
-         "d": 3.65
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/09.mp3",
-         "d": 3.98
         }
        }
       },
@@ -659,10 +355,6 @@
        "a": "dialogues/work-pouch-process/am_michael/10.mp3",
        "d": 3.58,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-pouch-process/af_heart/10.mp3",
-         "d": 3.1
-        },
         "af_bella": {
          "a": "dialogues/work-pouch-process/af_bella/10.mp3",
          "d": 3.18
@@ -670,18 +362,6 @@
         "am_michael": {
          "a": "dialogues/work-pouch-process/am_michael/10.mp3",
          "d": 3.58
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-pouch-process/am_fenrir/10.mp3",
-         "d": 3.31
-        },
-        "bf_emma": {
-         "a": "dialogues/work-pouch-process/bf_emma/10.mp3",
-         "d": 3.19
-        },
-        "bm_george": {
-         "a": "dialogues/work-pouch-process/bm_george/10.mp3",
-         "d": 3.63
         }
        }
       }
@@ -694,7 +374,7 @@
    "topic": "Du lịch",
    "title": "A trip I enjoyed",
    "desc": "Kể trải nghiệm (kiểu IELTS Part 2): Anna kể chuyến đi Hà Nội đầu tiên của cô.",
-   "voice": "af_heart",
+   "voice": "af_bella",
    "speakers": {
     "ANNA": "Anna"
    },
@@ -705,13 +385,9 @@
       {
        "m": "I'd like to **talk** about a **trip** to **Ha**noi / that I took last **spring**. ↘",
        "t": "I'd like to talk about a trip to Hanoi that I took last spring.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/01.mp3",
-       "d": 3.36,
+       "a": "dialogues/travel-hanoi-trip/af_bella/01.mp3",
+       "d": 3.51,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/01.mp3",
-         "d": 3.36
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/01.mp3",
          "d": 3.51
@@ -719,31 +395,15 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/01.mp3",
          "d": 3.84
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/01.mp3",
-         "d": 3.67
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/01.mp3",
-         "d": 3.51
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/01.mp3",
-         "d": 3.91
         }
        }
       },
       {
        "m": "It was my **first** time in **Viet**nam, ↗ / and I was {**ner**vous|nervous} / but ex**cit**ed. ↘",
        "t": "It was my first time in Vietnam, and I was nervous but excited.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/02.mp3",
-       "d": 4.2,
+       "a": "dialogues/travel-hanoi-trip/af_bella/02.mp3",
+       "d": 4.29,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/02.mp3",
-         "d": 4.2
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/02.mp3",
          "d": 4.29
@@ -751,18 +411,6 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/02.mp3",
          "d": 4.63
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/02.mp3",
-         "d": 4.44
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/02.mp3",
-         "d": 4.27
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/02.mp3",
-         "d": 4.71
         }
        }
       }
@@ -774,13 +422,9 @@
       {
        "m": "After a **long** {**lay**over|layover} in **Seoul**, ↗ / I was **real**ly {**jet** lagged|jet lagged} when we **land**ed. ↘",
        "t": "After a long layover in Seoul, I was really jet lagged when we landed.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/03.mp3",
-       "d": 4.34,
+       "a": "dialogues/travel-hanoi-trip/af_bella/03.mp3",
+       "d": 4.45,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/03.mp3",
-         "d": 4.34
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/03.mp3",
          "d": 4.45
@@ -788,31 +432,15 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/03.mp3",
          "d": 4.74
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/03.mp3",
-         "d": 4.33
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/03.mp3",
-         "d": 4.02
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/03.mp3",
-         "d": 4.9
         }
        }
       },
       {
        "m": "So on the **first** day, ↗ / I just {**wan**dered|wander} around the **Old Quar**ter. ↘",
        "t": "So on the first day, I just wandered around the Old Quarter.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/04.mp3",
-       "d": 3.38,
+       "a": "dialogues/travel-hanoi-trip/af_bella/04.mp3",
+       "d": 3.51,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/04.mp3",
-         "d": 3.38
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/04.mp3",
          "d": 3.51
@@ -820,31 +448,15 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/04.mp3",
          "d": 3.79
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/04.mp3",
-         "d": 3.6
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/04.mp3",
-         "d": 3.55
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/04.mp3",
-         "d": 4.15
         }
        }
       },
       {
        "m": "The streets were **nar**row and {**crowd**ed|Crowded}, ↗ / and there were **mo**torbikes **ev**erywhere. ↘",
        "t": "The streets were narrow and crowded, and there were motorbikes everywhere.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/05.mp3",
-       "d": 3.64,
+       "a": "dialogues/travel-hanoi-trip/af_bella/05.mp3",
+       "d": 3.8,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/05.mp3",
-         "d": 3.64
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/05.mp3",
          "d": 3.8
@@ -852,31 +464,15 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/05.mp3",
          "d": 4.04
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/05.mp3",
-         "d": 3.85
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/05.mp3",
-         "d": 3.71
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/05.mp3",
-         "d": 4.33
         }
        }
       },
       {
        "m": "The **next** morning, ↗ / I **vis**ited the {**Tem**ple of **Lit**erature|Temple of Literature}, ↗ / which was **calm** and **beau**tiful. ↘",
        "t": "The next morning, I visited the Temple of Literature, which was calm and beautiful.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/06.mp3",
-       "d": 4.72,
+       "a": "dialogues/travel-hanoi-trip/af_bella/06.mp3",
+       "d": 4.97,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/06.mp3",
-         "d": 4.72
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/06.mp3",
          "d": 4.97
@@ -884,31 +480,15 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/06.mp3",
          "d": 5.44
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/06.mp3",
-         "d": 5.11
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/06.mp3",
-         "d": 4.7
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/06.mp3",
-         "d": 5.43
         }
        }
       },
       {
        "m": "In the **eve**ning, ↗ / I tried the **street** food, ↗ / and the {cui**sine**|cuisine} **blew** my **mind**. ↘",
        "t": "In the evening, I tried the street food, and the cuisine blew my mind.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/07.mp3",
-       "d": 4.31,
+       "a": "dialogues/travel-hanoi-trip/af_bella/07.mp3",
+       "d": 4.45,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/07.mp3",
-         "d": 4.31
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/07.mp3",
          "d": 4.45
@@ -916,18 +496,6 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/07.mp3",
          "d": 5.02
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/07.mp3",
-         "d": 4.46
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/07.mp3",
-         "d": 4.27
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/07.mp3",
-         "d": 4.66
         }
        }
       }
@@ -939,13 +507,9 @@
       {
        "m": "{To be **hon**est|To be Honest}, ↗ / the **traf**fic was **scar**y at **first**. ↘",
        "t": "To be honest, the traffic was scary at first.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/08.mp3",
-       "d": 2.7,
+       "a": "dialogues/travel-hanoi-trip/af_bella/08.mp3",
+       "d": 2.68,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/08.mp3",
-         "d": 2.7
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/08.mp3",
          "d": 2.68
@@ -953,31 +517,15 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/08.mp3",
          "d": 2.93
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/08.mp3",
-         "d": 2.64
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/08.mp3",
-         "d": 2.7
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/08.mp3",
-         "d": 3.21
         }
        }
       },
       {
        "m": "But the **peo**ple were so **friend**ly / that I **want** to go **back** next **year**. ↘",
        "t": "But the people were so friendly that I want to go back next year.",
-       "a": "dialogues/travel-hanoi-trip/af_heart/09.mp3",
-       "d": 3.45,
+       "a": "dialogues/travel-hanoi-trip/af_bella/09.mp3",
+       "d": 3.62,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hanoi-trip/af_heart/09.mp3",
-         "d": 3.45
-        },
         "af_bella": {
          "a": "dialogues/travel-hanoi-trip/af_bella/09.mp3",
          "d": 3.62
@@ -985,18 +533,6 @@
         "am_michael": {
          "a": "dialogues/travel-hanoi-trip/am_michael/09.mp3",
          "d": 3.84
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hanoi-trip/am_fenrir/09.mp3",
-         "d": 3.73
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hanoi-trip/bf_emma/09.mp3",
-         "d": 3.45
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hanoi-trip/bm_george/09.mp3",
-         "d": 3.9
         }
        }
       }
@@ -1023,10 +559,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/01.mp3",
        "d": 3.77,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/01.mp3",
-         "d": 3.41
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/01.mp3",
          "d": 3.43
@@ -1034,18 +566,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/01.mp3",
          "d": 3.77
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/01.mp3",
-         "d": 3.53
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/01.mp3",
-         "d": 3.32
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/01.mp3",
-         "d": 3.9
         }
        }
       },
@@ -1055,10 +575,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/02.mp3",
        "d": 4.09,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/02.mp3",
-         "d": 3.68
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/02.mp3",
          "d": 3.76
@@ -1066,18 +582,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/02.mp3",
          "d": 4.09
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/02.mp3",
-         "d": 3.8
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/02.mp3",
-         "d": 3.7
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/02.mp3",
-         "d": 4.39
         }
        }
       },
@@ -1087,10 +591,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/03.mp3",
        "d": 4.68,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/03.mp3",
-         "d": 4.34
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/03.mp3",
          "d": 4.4
@@ -1098,18 +598,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/03.mp3",
          "d": 4.68
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/03.mp3",
-         "d": 4.35
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/03.mp3",
-         "d": 4.41
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/03.mp3",
-         "d": 4.75
         }
        }
       }
@@ -1124,10 +612,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/04.mp3",
        "d": 3.64,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/04.mp3",
-         "d": 3.28
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/04.mp3",
          "d": 3.36
@@ -1135,18 +619,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/04.mp3",
          "d": 3.64
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/04.mp3",
-         "d": 3.51
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/04.mp3",
-         "d": 3.44
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/04.mp3",
-         "d": 3.97
         }
        }
       },
@@ -1156,10 +628,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/05.mp3",
        "d": 3.18,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/05.mp3",
-         "d": 2.93
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/05.mp3",
          "d": 2.96
@@ -1167,18 +635,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/05.mp3",
          "d": 3.18
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/05.mp3",
-         "d": 2.98
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/05.mp3",
-         "d": 3.08
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/05.mp3",
-         "d": 3.3
         }
        }
       },
@@ -1188,10 +644,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/06.mp3",
        "d": 3.44,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/06.mp3",
-         "d": 3.3
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/06.mp3",
          "d": 3.26
@@ -1199,18 +651,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/06.mp3",
          "d": 3.44
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/06.mp3",
-         "d": 3.2
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/06.mp3",
-         "d": 3.36
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/06.mp3",
-         "d": 3.7
         }
        }
       }
@@ -1225,10 +665,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/07.mp3",
        "d": 4.86,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/07.mp3",
-         "d": 4.25
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/07.mp3",
          "d": 4.53
@@ -1236,18 +672,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/07.mp3",
          "d": 4.86
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/07.mp3",
-         "d": 4.69
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/07.mp3",
-         "d": 4.37
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/07.mp3",
-         "d": 5.04
         }
        }
       },
@@ -1257,10 +681,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/08.mp3",
        "d": 2.18,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/08.mp3",
-         "d": 1.98
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/08.mp3",
          "d": 1.95
@@ -1268,18 +688,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/08.mp3",
          "d": 2.18
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/08.mp3",
-         "d": 1.95
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/08.mp3",
-         "d": 2.0
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/08.mp3",
-         "d": 2.52
         }
        }
       },
@@ -1289,10 +697,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/09.mp3",
        "d": 4.21,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/09.mp3",
-         "d": 3.81
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/09.mp3",
          "d": 4.0
@@ -1300,18 +704,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/09.mp3",
          "d": 4.21
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/09.mp3",
-         "d": 3.98
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/09.mp3",
-         "d": 3.77
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/09.mp3",
-         "d": 4.3
         }
        }
       },
@@ -1321,10 +713,6 @@
        "a": "dialogues/food-pho-at-home/am_michael/10.mp3",
        "d": 2.88,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-pho-at-home/af_heart/10.mp3",
-         "d": 2.74
-        },
         "af_bella": {
          "a": "dialogues/food-pho-at-home/af_bella/10.mp3",
          "d": 2.77
@@ -1332,18 +720,6 @@
         "am_michael": {
          "a": "dialogues/food-pho-at-home/am_michael/10.mp3",
          "d": 2.88
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-pho-at-home/am_fenrir/10.mp3",
-         "d": 2.67
-        },
-        "bf_emma": {
-         "a": "dialogues/food-pho-at-home/bf_emma/10.mp3",
-         "d": 2.97
-        },
-        "bm_george": {
-         "a": "dialogues/food-pho-at-home/bm_george/10.mp3",
-         "d": 3.31
         }
        }
       }
@@ -1370,10 +746,6 @@
        "a": "dialogues/food-three-regions/af_bella/01.mp3",
        "d": 3.82,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/01.mp3",
-         "d": 3.73
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/01.mp3",
          "d": 3.82
@@ -1381,18 +753,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/01.mp3",
          "d": 4.09
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/01.mp3",
-         "d": 3.87
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/01.mp3",
-         "d": 3.76
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/01.mp3",
-         "d": 4.48
         }
        }
       },
@@ -1402,10 +762,6 @@
        "a": "dialogues/food-three-regions/af_bella/02.mp3",
        "d": 4.26,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/02.mp3",
-         "d": 4.17
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/02.mp3",
          "d": 4.26
@@ -1413,18 +769,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/02.mp3",
          "d": 4.73
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/02.mp3",
-         "d": 4.5
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/02.mp3",
-         "d": 4.32
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/02.mp3",
-         "d": 4.63
         }
        }
       }
@@ -1439,10 +783,6 @@
        "a": "dialogues/food-three-regions/af_bella/03.mp3",
        "d": 4.18,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/03.mp3",
-         "d": 4.03
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/03.mp3",
          "d": 4.18
@@ -1450,18 +790,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/03.mp3",
          "d": 4.51
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/03.mp3",
-         "d": 4.11
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/03.mp3",
-         "d": 4.05
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/03.mp3",
-         "d": 4.43
         }
        }
       },
@@ -1471,10 +799,6 @@
        "a": "dialogues/food-three-regions/af_bella/04.mp3",
        "d": 4.04,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/04.mp3",
-         "d": 4.03
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/04.mp3",
          "d": 4.04
@@ -1482,18 +806,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/04.mp3",
          "d": 4.36
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/04.mp3",
-         "d": 4.11
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/04.mp3",
-         "d": 4.04
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/04.mp3",
-         "d": 4.41
         }
        }
       },
@@ -1503,10 +815,6 @@
        "a": "dialogues/food-three-regions/af_bella/05.mp3",
        "d": 3.29,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/05.mp3",
-         "d": 3.24
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/05.mp3",
          "d": 3.29
@@ -1514,18 +822,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/05.mp3",
          "d": 3.72
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/05.mp3",
-         "d": 3.38
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/05.mp3",
-         "d": 3.36
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/05.mp3",
-         "d": 3.92
         }
        }
       },
@@ -1535,10 +831,6 @@
        "a": "dialogues/food-three-regions/af_bella/06.mp3",
        "d": 3.32,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/06.mp3",
-         "d": 3.16
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/06.mp3",
          "d": 3.32
@@ -1546,18 +838,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/06.mp3",
          "d": 3.69
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/06.mp3",
-         "d": 3.4
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/06.mp3",
-         "d": 3.29
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/06.mp3",
-         "d": 3.81
         }
        }
       }
@@ -1572,10 +852,6 @@
        "a": "dialogues/food-three-regions/af_bella/07.mp3",
        "d": 4.89,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/07.mp3",
-         "d": 4.77
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/07.mp3",
          "d": 4.89
@@ -1583,18 +859,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/07.mp3",
          "d": 5.15
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/07.mp3",
-         "d": 5.03
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/07.mp3",
-         "d": 4.63
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/07.mp3",
-         "d": 5.12
         }
        }
       },
@@ -1604,10 +868,6 @@
        "a": "dialogues/food-three-regions/af_bella/08.mp3",
        "d": 5.44,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/08.mp3",
-         "d": 5.29
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/08.mp3",
          "d": 5.44
@@ -1615,18 +875,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/08.mp3",
          "d": 5.71
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/08.mp3",
-         "d": 5.61
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/08.mp3",
-         "d": 5.15
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/08.mp3",
-         "d": 5.75
         }
        }
       },
@@ -1636,10 +884,6 @@
        "a": "dialogues/food-three-regions/af_bella/09.mp3",
        "d": 4.37,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/09.mp3",
-         "d": 4.25
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/09.mp3",
          "d": 4.37
@@ -1647,18 +891,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/09.mp3",
          "d": 4.54
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/09.mp3",
-         "d": 4.43
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/09.mp3",
-         "d": 4.21
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/09.mp3",
-         "d": 4.65
         }
        }
       }
@@ -1673,10 +905,6 @@
        "a": "dialogues/food-three-regions/af_bella/10.mp3",
        "d": 4.36,
        "v": {
-        "af_heart": {
-         "a": "dialogues/food-three-regions/af_heart/10.mp3",
-         "d": 4.25
-        },
         "af_bella": {
          "a": "dialogues/food-three-regions/af_bella/10.mp3",
          "d": 4.36
@@ -1684,18 +912,6 @@
         "am_michael": {
          "a": "dialogues/food-three-regions/am_michael/10.mp3",
          "d": 4.52
-        },
-        "am_fenrir": {
-         "a": "dialogues/food-three-regions/am_fenrir/10.mp3",
-         "d": 4.27
-        },
-        "bf_emma": {
-         "a": "dialogues/food-three-regions/bf_emma/10.mp3",
-         "d": 4.27
-        },
-        "bm_george": {
-         "a": "dialogues/food-three-regions/bm_george/10.mp3",
-         "d": 4.78
         }
        }
       }
@@ -1708,7 +924,7 @@
    "topic": "Công việc",
    "title": "A recyclable pouch",
    "desc": "Mô tả sản phẩm: Sarah, kỹ sư bao bì, giới thiệu túi snack đơn vật liệu dễ tái chế tại một hội nghị.",
-   "voice": "af_heart",
+   "voice": "af_bella",
    "speakers": {
     "SARAH": "Sarah"
    },
@@ -1719,13 +935,9 @@
       {
        "m": "At this year's packaging {**con**ference|conference}, ↗ / I'd like to show you our **new** re**cy**clable **pouch**. ↘",
        "t": "At this year's packaging conference, I'd like to show you our new recyclable pouch.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/01.mp3",
-       "d": 4.65,
+       "a": "dialogues/work-recyclable-pouch/af_bella/01.mp3",
+       "d": 4.77,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/01.mp3",
-         "d": 4.65
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/01.mp3",
          "d": 4.77
@@ -1733,31 +945,15 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/01.mp3",
          "d": 5.32
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/01.mp3",
-         "d": 5.08
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/01.mp3",
-         "d": 4.69
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/01.mp3",
-         "d": 5.53
         }
        }
       },
       {
        "m": "Our **cus**tomers {re**quire**|require} packaging that is **eas**ier to re**cy**cle, ↗ / and the {**in**dustry|industry} is **chang**ing **fast**. ↘",
        "t": "Our customers require packaging that is easier to recycle, and the industry is changing fast.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/02.mp3",
-       "d": 5.81,
+       "a": "dialogues/work-recyclable-pouch/af_bella/02.mp3",
+       "d": 6.16,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/02.mp3",
-         "d": 5.81
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/02.mp3",
          "d": 6.16
@@ -1765,18 +961,6 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/02.mp3",
          "d": 6.53
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/02.mp3",
-         "d": 6.13
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/02.mp3",
-         "d": 5.56
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/02.mp3",
-         "d": 6.71
         }
        }
       }
@@ -1788,13 +972,9 @@
       {
        "m": "So we de**signed** a {**mon**o-ma**te**rial **struc**ture|mono-material structure}, ↗ / made from **on**ly **one** kind of **plas**tic. ↘",
        "t": "So we designed a mono-material structure, made from only one kind of plastic.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/03.mp3",
-       "d": 4.81,
+       "a": "dialogues/work-recyclable-pouch/af_bella/03.mp3",
+       "d": 4.84,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/03.mp3",
-         "d": 4.81
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/03.mp3",
          "d": 4.84
@@ -1802,31 +982,15 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/03.mp3",
          "d": 5.34
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/03.mp3",
-         "d": 5.14
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/03.mp3",
-         "d": 4.73
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/03.mp3",
-         "d": 5.62
         }
        }
       },
       {
        "m": "The **hard**est part was the {**mois**ture **bar**rier|moisture barrier (WVTR)}, ↗ / because **snacks** go **stale** very **quick**ly. ↘",
        "t": "The hardest part was the moisture barrier, because snacks go stale very quickly.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/04.mp3",
-       "d": 4.36,
+       "a": "dialogues/work-recyclable-pouch/af_bella/04.mp3",
+       "d": 4.5,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/04.mp3",
-         "d": 4.36
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/04.mp3",
          "d": 4.5
@@ -1834,49 +998,21 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/04.mp3",
          "d": 5.04
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/04.mp3",
-         "d": 4.69
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/04.mp3",
-         "d": 4.35
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/04.mp3",
-         "d": 5.16
         }
        }
       },
       {
        "m": "After **ma**ny **tests**, ↗ / we kept the **same** {**shelf** life|shelf life}: ↗ / **nine months**. ↘",
        "t": "After many tests, we kept the same shelf life: nine months.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/05.mp3",
-       "d": 3.93,
+       "a": "dialogues/work-recyclable-pouch/af_bella/05.mp3",
+       "d": 4.09,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/05.mp3",
-         "d": 3.93
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/05.mp3",
          "d": 4.09
         },
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/05.mp3",
-         "d": 4.37
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/05.mp3",
-         "d": 4.07
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/05.mp3",
-         "d": 4.07
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/05.mp3",
          "d": 4.37
         }
        }
@@ -1889,13 +1025,9 @@
       {
        "m": "On the **press**, ↗ / we ad**just**ed the {**blade an**gle|blade angle} / to keep the **ink lay**er **e**ven. ↘",
        "t": "On the press, we adjusted the blade angle to keep the ink layer even.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/06.mp3",
-       "d": 4.25,
+       "a": "dialogues/work-recyclable-pouch/af_bella/06.mp3",
+       "d": 4.41,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/06.mp3",
-         "d": 4.25
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/06.mp3",
          "d": 4.41
@@ -1903,31 +1035,15 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/06.mp3",
          "d": 4.61
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/06.mp3",
-         "d": 4.53
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/06.mp3",
-         "d": 4.18
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/06.mp3",
-         "d": 4.9
         }
        }
       },
       {
        "m": "On the **pouch** machine, ↗ / we **keep** the **set**tings in the {**job mem**ory|recipe / job memory}, ↗ / so the **next** run starts **fast**er. ↘",
        "t": "On the pouch machine, we keep the settings in the job memory, so the next run starts faster.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/07.mp3",
-       "d": 5.41,
+       "a": "dialogues/work-recyclable-pouch/af_bella/07.mp3",
+       "d": 5.53,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/07.mp3",
-         "d": 5.41
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/07.mp3",
          "d": 5.53
@@ -1935,31 +1051,15 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/07.mp3",
          "d": 6.01
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/07.mp3",
-         "d": 5.78
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/07.mp3",
-         "d": 5.19
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/07.mp3",
-         "d": 5.75
         }
        }
       },
       {
        "m": "This film is **soft**er, ↗ / so we **check** the {**seal** in**teg**rity|seal integrity} / of **ev**ery **batch**, ↗ / and we do {one hundred **per**cent in**spec**tion|100% inspection} / with a **cam**era. ↘",
        "t": "This film is softer, so we check the seal integrity of every batch, and we do one hundred percent inspection with a camera.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/08.mp3",
-       "d": 7.79,
+       "a": "dialogues/work-recyclable-pouch/af_bella/08.mp3",
+       "d": 8.15,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/08.mp3",
-         "d": 7.79
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/08.mp3",
          "d": 8.15
@@ -1967,18 +1067,6 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/08.mp3",
          "d": 8.56
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/08.mp3",
-         "d": 8.49
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/08.mp3",
-         "d": 7.49
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/08.mp3",
-         "d": 8.36
         }
        }
       }
@@ -1990,13 +1078,9 @@
       {
        "m": "Our {a**nal**ysis|Analysis} shows a {sig**nif**icant|significant} **cut** / in our {**an**nual|annual} **waste**. ↘",
        "t": "Our analysis shows a significant cut in our annual waste.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/09.mp3",
-       "d": 3.5,
+       "a": "dialogues/work-recyclable-pouch/af_bella/09.mp3",
+       "d": 3.66,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/09.mp3",
-         "d": 3.5
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/09.mp3",
          "d": 3.66
@@ -2004,31 +1088,15 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/09.mp3",
          "d": 4.08
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/09.mp3",
-         "d": 3.82
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/09.mp3",
-         "d": 3.57
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/09.mp3",
-         "d": 4.08
         }
        }
       },
       {
        "m": "We be**lieve** this pouch has **great** {po**ten**tial|potential}, ↗ / and we're **hap**py to **send** you **sam**ples. ↘",
        "t": "We believe this pouch has great potential, and we're happy to send you samples.",
-       "a": "dialogues/work-recyclable-pouch/af_heart/10.mp3",
-       "d": 4.33,
+       "a": "dialogues/work-recyclable-pouch/af_bella/10.mp3",
+       "d": 4.53,
        "v": {
-        "af_heart": {
-         "a": "dialogues/work-recyclable-pouch/af_heart/10.mp3",
-         "d": 4.33
-        },
         "af_bella": {
          "a": "dialogues/work-recyclable-pouch/af_bella/10.mp3",
          "d": 4.53
@@ -2036,18 +1104,6 @@
         "am_michael": {
          "a": "dialogues/work-recyclable-pouch/am_michael/10.mp3",
          "d": 4.87
-        },
-        "am_fenrir": {
-         "a": "dialogues/work-recyclable-pouch/am_fenrir/10.mp3",
-         "d": 4.64
-        },
-        "bf_emma": {
-         "a": "dialogues/work-recyclable-pouch/bf_emma/10.mp3",
-         "d": 4.39
-        },
-        "bm_george": {
-         "a": "dialogues/work-recyclable-pouch/bm_george/10.mp3",
-         "d": 5.0
         }
        }
       }
@@ -2074,10 +1130,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/01.mp3",
        "d": 4.31,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/01.mp3",
-         "d": 4.11
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/01.mp3",
          "d": 4.31
@@ -2085,18 +1137,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/01.mp3",
          "d": 4.7
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/01.mp3",
-         "d": 4.51
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/01.mp3",
-         "d": 4.12
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/01.mp3",
-         "d": 5.05
         }
        }
       },
@@ -2106,10 +1146,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/02.mp3",
        "d": 4.3,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/02.mp3",
-         "d": 4.07
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/02.mp3",
          "d": 4.3
@@ -2117,18 +1153,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/02.mp3",
          "d": 4.5
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/02.mp3",
-         "d": 4.37
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/02.mp3",
-         "d": 4.05
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/02.mp3",
-         "d": 4.7
         }
        }
       }
@@ -2143,10 +1167,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/03.mp3",
        "d": 4.22,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/03.mp3",
-         "d": 4.13
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/03.mp3",
          "d": 4.22
@@ -2154,18 +1174,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/03.mp3",
          "d": 4.61
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/03.mp3",
-         "d": 4.36
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/03.mp3",
-         "d": 4.09
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/03.mp3",
-         "d": 4.77
         }
        }
       },
@@ -2175,10 +1183,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/04.mp3",
        "d": 4.69,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/04.mp3",
-         "d": 4.53
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/04.mp3",
          "d": 4.69
@@ -2186,18 +1190,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/04.mp3",
          "d": 4.89
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/04.mp3",
-         "d": 4.64
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/04.mp3",
-         "d": 4.19
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/04.mp3",
-         "d": 4.91
         }
        }
       }
@@ -2212,10 +1204,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/05.mp3",
        "d": 4.71,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/05.mp3",
-         "d": 4.4
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/05.mp3",
          "d": 4.71
@@ -2223,18 +1211,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/05.mp3",
          "d": 4.83
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/05.mp3",
-         "d": 4.76
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/05.mp3",
-         "d": 4.4
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/05.mp3",
-         "d": 5.06
         }
        }
       },
@@ -2244,10 +1220,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/06.mp3",
        "d": 4.24,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/06.mp3",
-         "d": 4.17
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/06.mp3",
          "d": 4.24
@@ -2255,18 +1227,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/06.mp3",
          "d": 4.6
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/06.mp3",
-         "d": 4.43
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/06.mp3",
-         "d": 4.32
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/06.mp3",
-         "d": 5.08
         }
        }
       },
@@ -2276,10 +1236,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/07.mp3",
        "d": 6.29,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/07.mp3",
-         "d": 6.0
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/07.mp3",
          "d": 6.29
@@ -2287,18 +1243,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/07.mp3",
          "d": 6.54
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/07.mp3",
-         "d": 6.53
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/07.mp3",
-         "d": 6.0
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/07.mp3",
-         "d": 6.92
         }
        }
       },
@@ -2308,10 +1252,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/08.mp3",
        "d": 4.2,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/08.mp3",
-         "d": 4.05
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/08.mp3",
          "d": 4.2
@@ -2319,18 +1259,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/08.mp3",
          "d": 4.56
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/08.mp3",
-         "d": 4.37
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/08.mp3",
-         "d": 4.23
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/08.mp3",
-         "d": 4.64
         }
        }
       }
@@ -2345,10 +1273,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/09.mp3",
        "d": 3.53,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/09.mp3",
-         "d": 3.39
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/09.mp3",
          "d": 3.53
@@ -2356,18 +1280,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/09.mp3",
          "d": 3.97
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/09.mp3",
-         "d": 3.56
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/09.mp3",
-         "d": 3.31
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/09.mp3",
-         "d": 3.93
         }
        }
       },
@@ -2377,10 +1289,6 @@
        "a": "dialogues/travel-hue-rainy-day/af_bella/10.mp3",
        "d": 2.04,
        "v": {
-        "af_heart": {
-         "a": "dialogues/travel-hue-rainy-day/af_heart/10.mp3",
-         "d": 2.08
-        },
         "af_bella": {
          "a": "dialogues/travel-hue-rainy-day/af_bella/10.mp3",
          "d": 2.04
@@ -2388,18 +1296,6 @@
         "am_michael": {
          "a": "dialogues/travel-hue-rainy-day/am_michael/10.mp3",
          "d": 2.33
-        },
-        "am_fenrir": {
-         "a": "dialogues/travel-hue-rainy-day/am_fenrir/10.mp3",
-         "d": 2.01
-        },
-        "bf_emma": {
-         "a": "dialogues/travel-hue-rainy-day/bf_emma/10.mp3",
-         "d": 2.26
-        },
-        "bm_george": {
-         "a": "dialogues/travel-hue-rainy-day/bm_george/10.mp3",
-         "d": 2.58
         }
        }
       }
@@ -2426,10 +1322,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/01.mp3",
        "d": 4.09,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/01.mp3",
-         "d": 3.69
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/01.mp3",
          "d": 3.74
@@ -2437,18 +1329,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/01.mp3",
          "d": 4.09
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/01.mp3",
-         "d": 3.99
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/01.mp3",
-         "d": 3.74
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/01.mp3",
-         "d": 4.2
         }
        }
       },
@@ -2458,10 +1338,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/02.mp3",
        "d": 5.8,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/02.mp3",
-         "d": 5.21
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/02.mp3",
          "d": 5.4
@@ -2469,18 +1345,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/02.mp3",
          "d": 5.8
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/02.mp3",
-         "d": 5.73
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/02.mp3",
-         "d": 5.18
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/02.mp3",
-         "d": 5.76
         }
        }
       },
@@ -2490,10 +1354,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/03.mp3",
        "d": 5.6,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/03.mp3",
-         "d": 4.88
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/03.mp3",
          "d": 5.03
@@ -2501,18 +1361,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/03.mp3",
          "d": 5.6
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/03.mp3",
-         "d": 5.21
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/03.mp3",
-         "d": 4.85
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/03.mp3",
-         "d": 5.42
         }
        }
       }
@@ -2527,10 +1375,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/04.mp3",
        "d": 4.44,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/04.mp3",
-         "d": 4.07
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/04.mp3",
          "d": 4.08
@@ -2538,18 +1382,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/04.mp3",
          "d": 4.44
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/04.mp3",
-         "d": 4.27
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/04.mp3",
-         "d": 3.94
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/04.mp3",
-         "d": 4.61
         }
        }
       },
@@ -2559,10 +1391,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/05.mp3",
        "d": 5.21,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/05.mp3",
-         "d": 4.34
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/05.mp3",
          "d": 4.62
@@ -2570,18 +1398,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/05.mp3",
          "d": 5.21
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/05.mp3",
-         "d": 4.8
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/05.mp3",
-         "d": 4.42
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/05.mp3",
-         "d": 4.97
         }
        }
       },
@@ -2591,10 +1407,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/06.mp3",
        "d": 3.98,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/06.mp3",
-         "d": 3.6
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/06.mp3",
          "d": 3.7
@@ -2602,18 +1414,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/06.mp3",
          "d": 3.98
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/06.mp3",
-         "d": 3.69
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/06.mp3",
-         "d": 3.52
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/06.mp3",
-         "d": 4.42
         }
        }
       },
@@ -2623,10 +1423,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/07.mp3",
        "d": 4.27,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/07.mp3",
-         "d": 3.8
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/07.mp3",
          "d": 3.93
@@ -2634,18 +1430,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/07.mp3",
          "d": 4.27
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/07.mp3",
-         "d": 4.14
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/07.mp3",
-         "d": 3.91
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/07.mp3",
-         "d": 4.48
         }
        }
       },
@@ -2655,10 +1439,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/08.mp3",
        "d": 4.96,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/08.mp3",
-         "d": 4.31
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/08.mp3",
          "d": 4.44
@@ -2666,18 +1446,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/08.mp3",
          "d": 4.96
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/08.mp3",
-         "d": 4.57
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/08.mp3",
-         "d": 4.24
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/08.mp3",
-         "d": 4.9
         }
        }
       }
@@ -2692,10 +1460,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/09.mp3",
        "d": 3.79,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/09.mp3",
-         "d": 3.36
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/09.mp3",
          "d": 3.46
@@ -2703,18 +1467,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/09.mp3",
          "d": 3.79
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/09.mp3",
-         "d": 3.58
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/09.mp3",
-         "d": 3.3
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/09.mp3",
-         "d": 3.83
         }
        }
       },
@@ -2724,10 +1476,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/10.mp3",
        "d": 4.52,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/10.mp3",
-         "d": 4.1
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/10.mp3",
          "d": 4.21
@@ -2735,18 +1483,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/10.mp3",
          "d": 4.52
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/10.mp3",
-         "d": 4.29
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/10.mp3",
-         "d": 4.01
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/10.mp3",
-         "d": 4.78
         }
        }
       },
@@ -2756,10 +1492,6 @@
        "a": "dialogues/life-english-busy-job/am_michael/11.mp3",
        "d": 1.46,
        "v": {
-        "af_heart": {
-         "a": "dialogues/life-english-busy-job/af_heart/11.mp3",
-         "d": 1.33
-        },
         "af_bella": {
          "a": "dialogues/life-english-busy-job/af_bella/11.mp3",
          "d": 1.28
@@ -2767,18 +1499,6 @@
         "am_michael": {
          "a": "dialogues/life-english-busy-job/am_michael/11.mp3",
          "d": 1.46
-        },
-        "am_fenrir": {
-         "a": "dialogues/life-english-busy-job/am_fenrir/11.mp3",
-         "d": 1.19
-        },
-        "bf_emma": {
-         "a": "dialogues/life-english-busy-job/bf_emma/11.mp3",
-         "d": 1.55
-        },
-        "bm_george": {
-         "a": "dialogues/life-english-busy-job/bm_george/11.mp3",
-         "d": 1.62
         }
        }
       }

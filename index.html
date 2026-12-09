@@ -1834,6 +1834,7 @@ function renderFlashcard(){
   badgeBack.className = 'status-badge ' + item.status;
   fcFlipped = false;
   document.getElementById('fcFlipWrap').classList.remove('flipped');
+  cardPrefetch(item);
 }
 function fcFlip(){
   fcFlipped = !fcFlipped;
@@ -1856,6 +1857,9 @@ function setSpeakRate(name){ speakRateName = name; safeSet(SPEAK_RATE_KEY, name)
 function setSpeakAuto(on){ speakAuto = on; safeSet(SPEAK_AUTO_KEY, on ? '1' : '0'); updateSpeakSettingsUI(); }
 function setSpeakRecord(on){ speakRecordOn = on; safeSet(SPEAK_RECORD_KEY, on ? '1' : '0'); updateSpeakSettingsUI(); }
 let speakVoiceName = safeGet(SPEAK_VOICE_NAME_KEY) || '';
+const CARD_VOICE = 'am_michael';                               // giọng thu sẵn cho thẻ (xem "Giọng Michael thu sẵn")
+const CARD_CLIP_RATES = {cham:0.75, vua:0.9, tunhien:1.0};   // tốc độ phát file theo ô Tốc độ đọc
+let cardClips = null;
 function setSpeakGender(g){ speakGender = g; safeSet(SPEAK_VOICE_KEY, g); speakVoiceName = ''; safeSet(SPEAK_VOICE_NAME_KEY, ''); refreshUSVoice(); testSpeak(); }
 function setSpeakVoiceName(name){ speakVoiceName = name; safeSet(SPEAK_VOICE_NAME_KEY, name); refreshUSVoice(); testSpeak(); }
 function testSpeak(){ speakText('I like reading books in my spare time, especially on weekends.'); }
@@ -1877,7 +1881,8 @@ function updateSpeakSettingsUI(){
   }
   const el = document.getElementById('speakVoiceName');
   if(el){
-    el.textContent = !usVoice ? 'Giọng đọc: mặc định của máy'
+    el.textContent = useCardVoice() ? 'Giọng đọc: Michael (giọng thu sẵn, nam, Mỹ). Từ chưa có giọng thu sẵn thì máy đọc.'
+      : !usVoice ? 'Giọng đọc: mặc định của máy'
       : speakVoiceName && usVoice.name === speakVoiceName ? `Giọng đọc: ${usVoice.name} (chọn tay)`
       : voiceFallback && speakGender==='nam' ? `Trình duyệt chưa cho dùng giọng nam Mỹ, đang dùng giọng ${usVoice.name}. Hãy thử chọn giọng khác ở ô "Chọn giọng cụ thể".`
       : `Giọng đọc: ${usVoice.name} (${speakGender==='nam' ? 'nam' : 'nữ'}, Mỹ)`;
@@ -2279,7 +2284,8 @@ function playMine(){
    đọc lại. Có ghi âm thì dùng shadowRecord() (không đọc lại âm chuẩn). */
 function speakText(text, opts){
   if(!text) return;
-  if(!('speechSynthesis' in window)){ alert('Trình duyệt này không hỗ trợ phát âm.'); return; }
+  const clips = cardClipsFor(text);
+  if(!clips && !('speechSynthesis' in window)){ alert('Trình duyệt này không hỗ trợ phát âm.'); return; }
   if(!usVoice) refreshUSVoice();
   const shadow = !!(opts && opts.shadow);
   const rate = SPEAK_RATES[speakRateName];
@@ -2315,7 +2321,79 @@ function speakText(text, opts){
     if(shadow) setSpeakUI('listen');
     speechSynthesis.speak(u);
   };
+  if(clips){
+    unlockMyAudio();                               // trong cú chạm: để thẻ <audio> dùng chung phát được trên iPhone
+    if(shadow) setSpeakUI('listen');
+    playCardClips(clips, run, CARD_CLIP_RATES[speakRateName] || 1, ()=>{
+      if(!shadow){ finishRun(); return; }
+      setSpeakUI('you');
+      later(Math.max(1200, text.length * 75 / rate + 500), finishRun);
+    }, ()=>{ if('speechSynthesis' in window) next(); else finishRun(); });   // file không phát được: giọng máy đọc
+    return;
+  }
   next();
+}
+
+/* ---- Giọng Michael thu sẵn cho thẻ (anh Phúc, 2026-12-09: "create voice for flashcard, the same shadowing") ----
+   voice/am_michael.json = {clips: {câu: [tên file, giây]}}, tạo bằng tools/voice/build_cards.py từ Từ, Ví dụ và ba dạng
+   động từ bất quy tắc của mọi mục. Dùng khi Cài đặt → Giọng đọc = Nam và không chọn tay giọng cụ thể; mọi chỗ gọi
+   speakText() (thẻ, Đọc theo → Âm chuẩn, Luyện tập, Cụm hôm nay) đều dùng. Câu không có file (từ thêm sau lần tạo giọng,
+   câu có tiếng Việt, câu "đổi dạng"...) hoặc file không tải được thì giọng máy đọc như cũ. */
+fetch('voice/' + CARD_VOICE + '.json').then(r=>r.ok ? r.json() : null)
+  .then(j=>{ cardClips = (j && j.clips) || null; updateSpeakSettingsUI(); }).catch(()=>{});
+function useCardVoice(){ return !!cardClips && speakGender === 'nam' && !speakVoiceName; }
+function cardClipsFor(text){
+  if(!useCardVoice()) return null;
+  const one = k=>{ const c = cardClips[k]; return c ? {url: 'voice/' + CARD_VOICE + '/' + c[0] + '.mp3', d: c[1]} : null; };
+  const t = String(text).replace(/\s+/g,' ').trim();
+  if(one(t)) return [one(t)];
+  // Luyện tập ngữ pháp đọc "go, went, gone. <câu ví dụ>": hai câu, mỗi câu một file
+  for(let i = t.indexOf('. '); i > 0; i = t.indexOf('. ', i + 1)){
+    const a = one(t.slice(0, i)), b = one(t.slice(i + 2));
+    if(a && b) return [a, b];
+  }
+  return null;
+}
+/* Tải trước file của thẻ đang hiện để bấm Nghe là phát ngay (dlgClipUrl giữ lại trong bộ nhớ) */
+function cardPrefetch(item){
+  if(!item || !useCardVoice()) return;
+  [item.term, item.example && exampleSpeech(item), verbFormsSpeech(item)].forEach(t=>{
+    const c = t && cardClipsFor(t);
+    if(c) c.forEach(x=>dlgClipUrl(x.url).catch(()=>{}));
+  });
+}
+/* Phát lần lượt các file của một câu trên thẻ <audio> dùng chung (như Hội thoại shadowing). Dừng khi có lượt đọc mới
+   (speakRun) hoặc khi phát lại bị dừng (myPlayRun). done() khi xong; fail() khi một file không tải/phát được. */
+function playCardClips(clips, run, rate, done, fail){
+  const prun = myPlayRun;
+  const a = myAudioEl || (myAudioEl = new Audio());
+  let k = 0;
+  const live = ()=>run === speakRun && prun === myPlayRun;
+  const step = ()=>{
+    if(!live()) return;
+    if(k >= clips.length){ if(myAudio === a) myAudio = null; done(); return; }
+    const c = clips[k++];
+    let fin = false, guard = null;
+    const end = ok=>{
+      if(fin) return;
+      fin = true; clearTimeout(guard);
+      if(!live()) return;
+      if(!ok){ try{ a.pause(); }catch(e){} if(myAudio === a) myAudio = null; fail(); return; }
+      if(k < clips.length) speakTimer = setTimeout(step, SPEAK_GAP_LONG / rate); else step();
+    };
+    dlgClipUrl(c.url).then(url=>{
+      if(fin || !live()) return;
+      a.muted = false;
+      a.src = url;
+      a.defaultPlaybackRate = a.playbackRate = rate;
+      myAudio = a;
+      a.onended = ()=>end(true);
+      a.onerror = ()=>end(false);
+      guard = setTimeout(()=>{ try{ a.pause(); }catch(e){} end(true); }, c.d / rate * 1000 + 4000);   // chống treo
+      a.play().catch(()=>end(false));
+    }, ()=>end(false));
+  };
+  step();
 }
 /* "Đọc theo" có ghi âm: KHÔNG đọc lại âm chuẩn, bấm là bíp rồi ghi giọng người học ngay.
    Máy tính: micro mở 1 lần cho cả phiên, giữa các lượt chỉ tắt tiếng. iPhone: đóng hẳn sau mỗi lượt (xem MIC_CLOSE_EACH_TAKE).
