@@ -283,6 +283,8 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .dlg-tools{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;}
   .dlg-legend{font-size:13px;color:var(--ink-2);}
   .dlg-tools .speak-small{flex:none;white-space:nowrap;}
+  .dlg-voice{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;color:var(--ink-2);}
+  .dlg-voice select{flex:1;min-width:0;min-height:40px;padding:6px 10px;}
   .dlg-lines{margin:6px 0 4px;}
   .dlg-line{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--border);}
   .dlg-who{flex:none;width:60px;margin-top:3px;padding:2px 0;border-radius:999px;text-align:center;font-size:13px;font-weight:700;background:var(--lav-100);color:var(--lav-ink);}
@@ -1034,7 +1036,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 <div class="modal-overlay" id="dlgListOverlay" onclick="if(event.target===this) closeDlgList()">
   <div class="modal">
     <h3>Shadowing: bài mô tả</h3>
-    <p class="muted" style="margin-top:-6px;">Giọng Mỹ, dùng từ vựng của bạn. Chọn một bài để luyện.</p>
+    <p class="muted" style="margin-top:-6px;">Dùng từ vựng của bạn, giọng Mỹ hoặc Anh (chọn trong bài). Chọn một bài để luyện.</p>
     <div id="dlgListBody"></div>
     <div class="modal-actions">
       <button class="btn btn-outline" onclick="closeDlgList()">Đóng</button>
@@ -1052,6 +1054,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       <button data-v="shadow" onclick="setDlgMode('shadow')">Shadow</button>
     </div>
     <p class="muted" id="dlgHint" style="margin:8px 0 0;"></p>
+    <div class="dlg-voice" id="dlgVoiceRow"><label for="dlgVoiceSel">Giọng đọc</label><select id="dlgVoiceSel" onchange="setDlgVoice(this.value)"></select></div>
     <div class="dlg-tools">
       <span class="dlg-legend">Chữ đậm: nhấn · / ngắt · ↗↘ lên/xuống giọng · ‿ nối âm</span>
       <button class="speak-small" id="dlgHideBtn" onclick="toggleDlgHide()">Ẩn chữ</button>
@@ -4045,10 +4048,15 @@ function submitPin(){
    Tiến độ: nghe hết cả bài (từ câu đầu) là 1 lượt, cộng vào {l, r, s} của bài theo chế độ. Lưu trên máy (DLG_PROGRESS_KEY)
    và đồng bộ qua learningApp/hoangphuc_progress, trường dlg[mã máy][mã bài]: mỗi máy chỉ ghi phần của mình, số hiện ra
    là cộng các máy. Cần quy tắc Firestore cho trường dlg; chưa triển khai thì lần ghi đó bị từ chối, số trên máy vẫn đúng.
+   Từ 2026-12-09 (anh Phúc: "không có nhấn nhá, ngưng nghỉ và cho tôi chọn loại giọng"): file đọc có khoảng nghỉ ở dấu /,
+   và mỗi câu có sẵn nhiều giọng: dialogues.json có voices [{id, name}], mỗi bài có voice (giọng mặc định), mỗi câu có
+   v {mã giọng: {a, d}} (file dialogues/<mã bài>/<mã giọng>/NN.mp3); a/d của câu vẫn là giọng mặc định. Giọng chọn ở ô
+   "Giọng đọc" trong bài, nhớ trên từng máy (DLG_VOICE_KEY, rỗng = theo bài), dùng cho mọi bài; dlgClipOf() chọn file.
 ============================================================ */
 const DLG_URL = 'dialogues/dialogues.json';
 const DLG_PROGRESS_KEY = 'tkmb_dlg_progress_v1';
 const DLG_MODE_KEY = 'tkmb_dlg_mode';
+const DLG_VOICE_KEY = 'tkmb_dlg_voice';
 const DLG_SLOW = 0.85;
 const DLG_MODES = {listen: 'Nghe cả bài', repeat: 'Lặp lại', shadow: 'Shadow'};
 const DLG_HINTS = {
@@ -4060,6 +4068,8 @@ let dlgLessons = null, dlgLoading = null;
 let dlgLesson = null, dlgFlat = [], dlgSel = 0, dlgCur = -1, dlgTok = 0, dlgTimer = null, dlgHide = false;
 let dlgMode = DLG_MODES[safeGet(DLG_MODE_KEY)] ? safeGet(DLG_MODE_KEY) : 'listen';
 let dlgOthers = {};          // tiến độ của các máy khác (từ cloud), cộng theo mã bài
+let dlgVoices = [];          // các giọng có sẵn (dialogues.json)
+let dlgVoicePick = safeGet(DLG_VOICE_KEY) || '';   // giọng anh chọn; rỗng = giọng của từng bài
 const dlgClips = new Map();  // file mp3 đã tải trong phiên: đường dẫn -> Promise(blob URL)
 
 function dlgLoad(){
@@ -4067,7 +4077,7 @@ function dlgLoad(){
   if(!dlgLoading){
     dlgLoading = fetch(DLG_URL, {cache:'no-cache'})
       .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
-      .then(j=>{ dlgLessons = (j && j.lessons) || []; dlgLoading = null; return dlgLessons; },
+      .then(j=>{ dlgLessons = (j && j.lessons) || []; dlgVoices = (j && j.voices) || []; dlgLoading = null; return dlgLessons; },
             e=>{ dlgLoading = null; throw e; });
   }
   return dlgLoading;
@@ -4081,6 +4091,12 @@ function dlgClipUrl(path){
   }
   return dlgClips.get(path);
 }
+/* File và độ dài của một câu theo giọng đang chọn; câu không có giọng đó thì dùng giọng mặc định của bài. */
+function dlgClipOf(s){
+  const id = dlgVoicePick || (dlgLesson && dlgLesson.voice);
+  return (s.v && s.v[id]) || {a: s.a, d: s.d};
+}
+function dlgPrefetch(){ dlgFlat.forEach(x=>dlgClipUrl(dlgClipOf(x.s).a).catch(()=>{})); }
 
 /* ---- Tiến độ ---- */
 function dlgMine(){ try{ return JSON.parse(safeGet(DLG_PROGRESS_KEY) || '{}') || {}; }catch(e){ return {}; } }
@@ -4135,11 +4151,11 @@ function dlgReconcilePatch(all){
 function renderDlgEntry(){
   const el = document.getElementById('dlgEntryStats');
   if(!el) return;
-  if(!dlgLessons){ el.textContent = 'Nghe, nhắc lại và nói theo bài mô tả giọng Mỹ'; dlgLoad().then(renderDlgEntry, ()=>{}); return; }
+  if(!dlgLessons){ el.textContent = 'Nghe, nhắc lại và nói theo bài mô tả'; dlgLoad().then(renderDlgEntry, ()=>{}); return; }
   const ids = dlgLessons.map(L=>L.id);
   const n = ids.reduce((a, id)=>a + dlgTotal(dlgStats(id)), 0);
   el.textContent = n ? `Đã luyện ${n} lượt · ${dlgLessons.length} bài`
-                     : 'Nghe, nhắc lại và nói theo bài mô tả giọng Mỹ';
+                     : 'Nghe, nhắc lại và nói theo bài mô tả';
 }
 function openDlgList(){
   const body = document.getElementById('dlgListBody');
@@ -4174,10 +4190,10 @@ function openDlg(id){
   document.getElementById('dlgTopic').textContent = L.topic;
   document.getElementById('dlgTitle').textContent = L.title;
   document.getElementById('dlgDesc').textContent = L.desc || '';
-  renderDlgLines(); renderDlgMode(); renderDlgDone(); renderDlgPlay(); setDlgStatus('');
+  renderDlgLines(); renderDlgMode(); renderDlgVoice(); renderDlgDone(); renderDlgPlay(); setDlgStatus('');
   document.getElementById('dlgOverlay').classList.add('show');
   document.querySelector('#dlgOverlay .modal').scrollTop = 0;
-  dlgFlat.forEach(x=>dlgClipUrl(x.s.a).catch(()=>{}));   // tải sẵn: phát liền mạch, và lần sau mất mạng vẫn nghe được
+  dlgPrefetch();   // tải sẵn giọng đang chọn: phát liền mạch, và lần sau mất mạng vẫn nghe được
 }
 function closeDlg(){
   stopSpeaking(); clearTakes();
@@ -4220,6 +4236,20 @@ function dlgHighlight(scroll){
 function renderDlgMode(){
   setSegActive('dlgModeSeg', dlgMode);
   document.getElementById('dlgHint').textContent = DLG_HINTS[dlgMode];
+}
+function renderDlgVoice(){
+  const sel = document.getElementById('dlgVoiceSel');
+  document.getElementById('dlgVoiceRow').style.display = dlgVoices.length ? '' : 'none';
+  const own = dlgVoices.find(v=>v.id === dlgLesson.voice);
+  sel.innerHTML = `<option value="">Theo bài${own ? ': ' + escapeHtml(own.name) : ''}</option>` +
+    dlgVoices.map(v=>`<option value="${escapeHtml(v.id)}">${escapeHtml(v.name)}</option>`).join('');
+  sel.value = dlgVoices.some(v=>v.id === dlgVoicePick) ? dlgVoicePick : '';
+}
+function setDlgVoice(v){
+  stopSpeaking(); clearTakes();
+  dlgVoicePick = v;
+  safeSet(DLG_VOICE_KEY, v);
+  dlgPrefetch();
 }
 function renderDlgDone(){
   if(!dlgLesson) return;
@@ -4283,7 +4313,7 @@ function dlgStart(from, to, mode){
       if(tok !== dlgTok) return;
       let gap;
       if(mode === 'repeat'){
-        gap = x.s.d / rate * 1200 + 1000;              // dài hơn câu vừa nghe 20%, cộng 1 giây
+        gap = dlgClipOf(x.s).d / rate * 1200 + 1000;              // dài hơn câu vừa nghe 20%, cộng 1 giây
         dlgCur = -1; dlgHighlight();
         setDlgStatus('Đến lượt bạn nhắc lại...');
       } else gap = i + 1 >= to ? 0 : dlgFlat[i + 1].li === x.li ? 350 : 700;   // nghỉ ngắn trong một lượt lời / đoạn văn, dài hơn khi đổi người / sang đoạn mới
@@ -4311,7 +4341,7 @@ function dlgHalt(){
 /* Phát 1 câu bằng file mp3 (thẻ <audio> dùng chung, đã mở khoá); không tải/phát được thì đọc bằng giọng máy.
    done() chỉ gọi khi không bị dừng giữa chừng (stopSpeaking() tăng myPlayRun). */
 function dlgPlayClip(s, rate, done){
-  const run = myPlayRun;
+  const run = myPlayRun, c = dlgClipOf(s);
   const a = myAudioEl || (myAudioEl = new Audio());
   let fin = false, guard = null;
   const end = ()=>{
@@ -4328,7 +4358,7 @@ function dlgPlayClip(s, rate, done){
     if(myAudio === a){ try{ a.pause(); }catch(e){} myAudio = null; }
     dlgSpeak(s.t, done);
   };
-  dlgClipUrl(s.a).then(url=>{
+  dlgClipUrl(c.a).then(url=>{
     if(fin || run !== myPlayRun) return;
     a.muted = false;
     a.src = url;
@@ -4336,7 +4366,7 @@ function dlgPlayClip(s, rate, done){
     myAudio = a;
     a.onended = end;
     a.onerror = fallback;
-    guard = setTimeout(()=>{ try{ a.pause(); }catch(e){} end(); }, s.d / rate * 1000 + 4000);   // chống treo như speakGuard
+    guard = setTimeout(()=>{ try{ a.pause(); }catch(e){} end(); }, c.d / rate * 1000 + 4000);   // chống treo như speakGuard
     a.play().catch(fallback);
   }, fallback);
 }

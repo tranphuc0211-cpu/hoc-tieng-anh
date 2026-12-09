@@ -1,11 +1,38 @@
 {
- "v": 1,
+ "v": 2,
+ "voices": [
+  {
+   "id": "af_heart",
+   "name": "Nữ, Mỹ (Heart)"
+  },
+  {
+   "id": "af_bella",
+   "name": "Nữ, Mỹ (Bella)"
+  },
+  {
+   "id": "am_michael",
+   "name": "Nam, Mỹ (Michael)"
+  },
+  {
+   "id": "am_fenrir",
+   "name": "Nam, Mỹ (Fenrir)"
+  },
+  {
+   "id": "bf_emma",
+   "name": "Nữ, Anh (Emma)"
+  },
+  {
+   "id": "bm_george",
+   "name": "Nam, Anh (George)"
+  }
+ ],
  "lessons": [
   {
    "id": "life-favorite-room",
    "topic": "Đời sống",
    "title": "My favorite room",
    "desc": "Mô tả nơi chốn: Emma tả phòng khách nhỏ trong căn hộ của cô và vì sao cô thích nó.",
+   "voice": "af_bella",
    "speakers": {
     "EMMA": "Emma"
    },
@@ -16,14 +43,66 @@
       {
        "m": "My **fa**vorite room / is the **liv**ing room / in my **lit**tle a**part**ment. ↘",
        "t": "My favorite room is the living room in my little apartment.",
-       "a": "dialogues/life-favorite-room/01.mp3",
-       "d": 3.7
+       "a": "dialogues/life-favorite-room/af_bella/01.mp3",
+       "d": 3.84,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/01.mp3",
+         "d": 3.67
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/01.mp3",
+         "d": 3.84
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/01.mp3",
+         "d": 4.08
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/01.mp3",
+         "d": 3.99
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/01.mp3",
+         "d": 3.81
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/01.mp3",
+         "d": 4.25
+        }
+       }
       },
       {
        "m": "It's **small**, ↗ / but it's {**neat**|Neat ~ compact} and {**pleas**ant|pleasant}. ↘",
        "t": "It's small, but it's neat and pleasant.",
-       "a": "dialogues/life-favorite-room/02.mp3",
-       "d": 2.21
+       "a": "dialogues/life-favorite-room/af_bella/02.mp3",
+       "d": 2.25,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/02.mp3",
+         "d": 2.29
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/02.mp3",
+         "d": 2.25
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/02.mp3",
+         "d": 2.37
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/02.mp3",
+         "d": 2.19
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/02.mp3",
+         "d": 2.44
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/02.mp3",
+         "d": 2.83
+        }
+       }
       }
      ]
     },
@@ -33,26 +112,130 @@
       {
        "m": "{The **couch**|The couch} is right **next** to the **win**dow, ↗ / so I get a **lot** of **sun**light in the **morn**ing. ↘",
        "t": "The couch is right next to the window, so I get a lot of sunlight in the morning.",
-       "a": "dialogues/life-favorite-room/03.mp3",
-       "d": 4.37
+       "a": "dialogues/life-favorite-room/af_bella/03.mp3",
+       "d": 4.37,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/03.mp3",
+         "d": 4.32
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/03.mp3",
+         "d": 4.37
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/03.mp3",
+         "d": 4.73
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/03.mp3",
+         "d": 4.59
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/03.mp3",
+         "d": 4.16
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/03.mp3",
+         "d": 4.72
+        }
+       }
       },
       {
        "m": "There's {a **lamp**|A lamp} on a **lit**tle **ta**ble / for **read**ing at **night**. ↘",
        "t": "There's a lamp on a little table for reading at night.",
-       "a": "dialogues/life-favorite-room/04.mp3",
-       "d": 3.02
+       "a": "dialogues/life-favorite-room/af_bella/04.mp3",
+       "d": 2.9,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/04.mp3",
+         "d": 2.9
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/04.mp3",
+         "d": 2.9
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/04.mp3",
+         "d": 3.18
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/04.mp3",
+         "d": 3.07
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/04.mp3",
+         "d": 3.03
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/04.mp3",
+         "d": 3.55
+        }
+       }
       },
       {
        "m": "On the **oth**er side, ↗ / there are **wood**en {**cup**boards|Cupboards} / for my **books** and **board** games. ↘",
        "t": "On the other side, there are wooden cupboards for my books and board games.",
-       "a": "dialogues/life-favorite-room/05.mp3",
-       "d": 4.1
+       "a": "dialogues/life-favorite-room/af_bella/05.mp3",
+       "d": 4.26,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/05.mp3",
+         "d": 4.25
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/05.mp3",
+         "d": 4.26
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/05.mp3",
+         "d": 4.75
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/05.mp3",
+         "d": 4.54
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/05.mp3",
+         "d": 4.13
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/05.mp3",
+         "d": 4.73
+        }
+       }
       },
       {
        "m": "I put **ev**erything a**way** in the {**draw**ers|Drawers}, ↗ / so the room **nev**er looks {**mess**y|Messy}. ↘",
        "t": "I put everything away in the drawers, so the room never looks messy.",
-       "a": "dialogues/life-favorite-room/06.mp3",
-       "d": 3.71
+       "a": "dialogues/life-favorite-room/af_bella/06.mp3",
+       "d": 3.68,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/06.mp3",
+         "d": 3.66
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/06.mp3",
+         "d": 3.68
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/06.mp3",
+         "d": 4.09
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/06.mp3",
+         "d": 3.95
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/06.mp3",
+         "d": 3.62
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/06.mp3",
+         "d": 4.21
+        }
+       }
       }
      ]
     },
@@ -62,20 +245,98 @@
       {
        "m": "In my {**spare** time|Spare time}, ↗ / I **sit** there with a cup of **tea** / and just re**lax**. ↘",
        "t": "In my spare time, I sit there with a cup of tea and just relax.",
-       "a": "dialogues/life-favorite-room/07.mp3",
-       "d": 3.86
+       "a": "dialogues/life-favorite-room/af_bella/07.mp3",
+       "d": 4.05,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/07.mp3",
+         "d": 4.03
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/07.mp3",
+         "d": 4.05
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/07.mp3",
+         "d": 4.47
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/07.mp3",
+         "d": 4.3
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/07.mp3",
+         "d": 4.07
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/07.mp3",
+         "d": 4.64
+        }
+       }
       },
       {
        "m": "It's so {**tran**quil|tranquil} / that I {**hard**ly|Hardly} hear the **traf**fic out**side**. ↘",
        "t": "It's so tranquil that I hardly hear the traffic outside.",
-       "a": "dialogues/life-favorite-room/08.mp3",
-       "d": 3.27
+       "a": "dialogues/life-favorite-room/af_bella/08.mp3",
+       "d": 3.35,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/08.mp3",
+         "d": 3.28
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/08.mp3",
+         "d": 3.35
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/08.mp3",
+         "d": 3.74
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/08.mp3",
+         "d": 3.52
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/08.mp3",
+         "d": 3.31
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/08.mp3",
+         "d": 3.75
+        }
+       }
       },
       {
        "m": "{I would **say**|I would say} / it's the **co**ziest place I **know**. ↘",
        "t": "I would say it's the coziest place I know.",
-       "a": "dialogues/life-favorite-room/09.mp3",
-       "d": 2.15
+       "a": "dialogues/life-favorite-room/af_bella/09.mp3",
+       "d": 2.65,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-favorite-room/af_heart/09.mp3",
+         "d": 2.62
+        },
+        "af_bella": {
+         "a": "dialogues/life-favorite-room/af_bella/09.mp3",
+         "d": 2.65
+        },
+        "am_michael": {
+         "a": "dialogues/life-favorite-room/am_michael/09.mp3",
+         "d": 2.85
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-favorite-room/am_fenrir/09.mp3",
+         "d": 2.56
+        },
+        "bf_emma": {
+         "a": "dialogues/life-favorite-room/bf_emma/09.mp3",
+         "d": 2.74
+        },
+        "bm_george": {
+         "a": "dialogues/life-favorite-room/bm_george/09.mp3",
+         "d": 3.05
+        }
+       }
       }
      ]
     }
@@ -86,6 +347,7 @@
    "topic": "Công việc",
    "title": "How a pouch is made",
    "desc": "Quy trình: Mike, trưởng phòng kế hoạch, kể các bước làm ra một túi đứng, từ trục in đến máy làm túi.",
+   "voice": "am_michael",
    "speakers": {
     "MIKE": "Mike"
    },
@@ -96,20 +358,98 @@
       {
        "m": "**To**day, ↗ / I'll ex**plain** how we make a {**stand**-up **pouch**|stand-up pouch (doypack)}. ↘",
        "t": "Today, I'll explain how we make a stand-up pouch.",
-       "a": "dialogues/work-pouch-process/01.mp3",
-       "d": 3.05
+       "a": "dialogues/work-pouch-process/am_michael/01.mp3",
+       "d": 3.27,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/01.mp3",
+         "d": 3.03
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/01.mp3",
+         "d": 2.99
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/01.mp3",
+         "d": 3.27
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/01.mp3",
+         "d": 3.09
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/01.mp3",
+         "d": 3.14
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/01.mp3",
+         "d": 3.53
+        }
+       }
       },
       {
        "m": "**First**, ↗ / we pre**pare** the {en**graved cyl**inders|engraved cylinder}, ↗ / **one** for **each** color. ↘",
        "t": "First, we prepare the engraved cylinders, one for each color.",
-       "a": "dialogues/work-pouch-process/02.mp3",
-       "d": 3.94
+       "a": "dialogues/work-pouch-process/am_michael/02.mp3",
+       "d": 4.25,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/02.mp3",
+         "d": 3.9
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/02.mp3",
+         "d": 4.04
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/02.mp3",
+         "d": 4.25
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/02.mp3",
+         "d": 4.1
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/02.mp3",
+         "d": 3.85
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/02.mp3",
+         "d": 4.4
+        }
+       }
       },
       {
        "m": "At the **same** time, ↗ / the {**ink** room|ink kitchen / ink room} **mix**es the ink / and **checks** the {vis**cos**ity|viscosity}. ↘",
        "t": "At the same time, the ink room mixes the ink and checks the viscosity.",
-       "a": "dialogues/work-pouch-process/03.mp3",
-       "d": 4.42
+       "a": "dialogues/work-pouch-process/am_michael/03.mp3",
+       "d": 4.83,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/03.mp3",
+         "d": 4.36
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/03.mp3",
+         "d": 4.49
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/03.mp3",
+         "d": 4.83
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/03.mp3",
+         "d": 4.59
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/03.mp3",
+         "d": 4.34
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/03.mp3",
+         "d": 4.9
+        }
+       }
       }
      ]
     },
@@ -119,26 +459,130 @@
       {
        "m": "**Then** / we print the **film** / on a ten-color {**print**ing press|printing press}. ↘",
        "t": "Then we print the film on a ten-color printing press.",
-       "a": "dialogues/work-pouch-process/04.mp3",
-       "d": 2.91
+       "a": "dialogues/work-pouch-process/am_michael/04.mp3",
+       "d": 3.85,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/04.mp3",
+         "d": 3.48
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/04.mp3",
+         "d": 3.56
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/04.mp3",
+         "d": 3.85
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/04.mp3",
+         "d": 3.47
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/04.mp3",
+         "d": 3.5
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/04.mp3",
+         "d": 3.93
+        }
+       }
       },
       {
        "m": "The **op**erator watches the {**reg**ister|register / registration} **close**ly, ↗ / so every **col**or lines **up**. ↘",
        "t": "The operator watches the register closely, so every color lines up.",
-       "a": "dialogues/work-pouch-process/05.mp3",
-       "d": 4.58
+       "a": "dialogues/work-pouch-process/am_michael/05.mp3",
+       "d": 4.55,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/05.mp3",
+         "d": 4.0
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/05.mp3",
+         "d": 4.18
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/05.mp3",
+         "d": 4.55
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/05.mp3",
+         "d": 4.38
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/05.mp3",
+         "d": 4.09
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/05.mp3",
+         "d": 4.64
+        }
+       }
       },
       {
        "m": "{**Af**ter **that**|And then / after that}, ↗ / the printed film goes to {lam**i**nation|lamination / laminating}, ↗ / where we **glue** it to a **sec**ond **lay**er. ↘",
        "t": "After that, the printed film goes to lamination, where we glue it to a second layer.",
-       "a": "dialogues/work-pouch-process/06.mp3",
-       "d": 5.26
+       "a": "dialogues/work-pouch-process/am_michael/06.mp3",
+       "d": 5.46,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/06.mp3",
+         "d": 4.85
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/06.mp3",
+         "d": 5.17
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/06.mp3",
+         "d": 5.46
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/06.mp3",
+         "d": 5.21
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/06.mp3",
+         "d": 4.9
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/06.mp3",
+         "d": 5.44
+        }
+       }
       },
       {
        "m": "It needs a day or **two** for {**cur**ing|curing / aging} / be**fore** we can **cut** it. ↘",
        "t": "It needs a day or two for curing before we can cut it.",
-       "a": "dialogues/work-pouch-process/07.mp3",
-       "d": 2.93
+       "a": "dialogues/work-pouch-process/am_michael/07.mp3",
+       "d": 3.26,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/07.mp3",
+         "d": 3.02
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/07.mp3",
+         "d": 3.17
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/07.mp3",
+         "d": 3.26
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/07.mp3",
+         "d": 3.27
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/07.mp3",
+         "d": 3.1
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/07.mp3",
+         "d": 3.53
+        }
+       }
       }
      ]
     },
@@ -148,20 +592,98 @@
       {
        "m": "**Fi**nally, ↗ / the {**pouch**-making ma**chine**|pouch making machine / bag making machine} **seals** and **cuts** each **bag**. ↘",
        "t": "Finally, the pouch-making machine seals and cuts each bag.",
-       "a": "dialogues/work-pouch-process/08.mp3",
-       "d": 3.71
+       "a": "dialogues/work-pouch-process/am_michael/08.mp3",
+       "d": 3.78,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/08.mp3",
+         "d": 3.53
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/08.mp3",
+         "d": 3.67
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/08.mp3",
+         "d": 3.78
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/08.mp3",
+         "d": 3.57
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/08.mp3",
+         "d": 3.55
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/08.mp3",
+         "d": 4.38
+        }
+       }
       },
       {
        "m": "Our {**qual**ity|quality} team / **checks** the {**seal** strength|seal strength} / be**fore** we **ship**. ↘",
        "t": "Our quality team checks the seal strength before we ship.",
-       "a": "dialogues/work-pouch-process/09.mp3",
-       "d": 3.19
+       "a": "dialogues/work-pouch-process/am_michael/09.mp3",
+       "d": 4.0,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/09.mp3",
+         "d": 3.42
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/09.mp3",
+         "d": 3.59
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/09.mp3",
+         "d": 4.0
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/09.mp3",
+         "d": 3.73
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/09.mp3",
+         "d": 3.65
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/09.mp3",
+         "d": 3.98
+        }
+       }
       },
       {
        "m": "From **start** to **fin**ish, ↗ / the {**lead** time|lead time} is a**bout** **two weeks**. ↘",
        "t": "From start to finish, the lead time is about two weeks.",
-       "a": "dialogues/work-pouch-process/10.mp3",
-       "d": 3.58
+       "a": "dialogues/work-pouch-process/am_michael/10.mp3",
+       "d": 3.58,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-pouch-process/af_heart/10.mp3",
+         "d": 3.1
+        },
+        "af_bella": {
+         "a": "dialogues/work-pouch-process/af_bella/10.mp3",
+         "d": 3.18
+        },
+        "am_michael": {
+         "a": "dialogues/work-pouch-process/am_michael/10.mp3",
+         "d": 3.58
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-pouch-process/am_fenrir/10.mp3",
+         "d": 3.31
+        },
+        "bf_emma": {
+         "a": "dialogues/work-pouch-process/bf_emma/10.mp3",
+         "d": 3.19
+        },
+        "bm_george": {
+         "a": "dialogues/work-pouch-process/bm_george/10.mp3",
+         "d": 3.63
+        }
+       }
       }
      ]
     }
@@ -172,6 +694,7 @@
    "topic": "Du lịch",
    "title": "A trip I enjoyed",
    "desc": "Kể trải nghiệm (kiểu IELTS Part 2): Anna kể chuyến đi Hà Nội đầu tiên của cô.",
+   "voice": "af_heart",
    "speakers": {
     "ANNA": "Anna"
    },
@@ -182,14 +705,66 @@
       {
        "m": "I'd like to **talk** about a **trip** to **Ha**noi / that I took last **spring**. ↘",
        "t": "I'd like to talk about a trip to Hanoi that I took last spring.",
-       "a": "dialogues/travel-hanoi-trip/01.mp3",
-       "d": 3.28
+       "a": "dialogues/travel-hanoi-trip/af_heart/01.mp3",
+       "d": 3.36,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/01.mp3",
+         "d": 3.36
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/01.mp3",
+         "d": 3.51
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/01.mp3",
+         "d": 3.84
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/01.mp3",
+         "d": 3.67
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/01.mp3",
+         "d": 3.51
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/01.mp3",
+         "d": 3.91
+        }
+       }
       },
       {
        "m": "It was my **first** time in **Viet**nam, ↗ / and I was {**ner**vous|nervous} / but ex**cit**ed. ↘",
        "t": "It was my first time in Vietnam, and I was nervous but excited.",
-       "a": "dialogues/travel-hanoi-trip/02.mp3",
-       "d": 3.93
+       "a": "dialogues/travel-hanoi-trip/af_heart/02.mp3",
+       "d": 4.2,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/02.mp3",
+         "d": 4.2
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/02.mp3",
+         "d": 4.29
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/02.mp3",
+         "d": 4.63
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/02.mp3",
+         "d": 4.44
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/02.mp3",
+         "d": 4.27
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/02.mp3",
+         "d": 4.71
+        }
+       }
       }
      ]
     },
@@ -199,32 +774,162 @@
       {
        "m": "After a **long** {**lay**over|layover} in **Seoul**, ↗ / I was **real**ly {**jet** lagged|jet lagged} when we **land**ed. ↘",
        "t": "After a long layover in Seoul, I was really jet lagged when we landed.",
-       "a": "dialogues/travel-hanoi-trip/03.mp3",
-       "d": 4.34
+       "a": "dialogues/travel-hanoi-trip/af_heart/03.mp3",
+       "d": 4.34,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/03.mp3",
+         "d": 4.34
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/03.mp3",
+         "d": 4.45
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/03.mp3",
+         "d": 4.74
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/03.mp3",
+         "d": 4.33
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/03.mp3",
+         "d": 4.02
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/03.mp3",
+         "d": 4.9
+        }
+       }
       },
       {
        "m": "So on the **first** day, ↗ / I just {**wan**dered|wander} around the **Old Quar**ter. ↘",
        "t": "So on the first day, I just wandered around the Old Quarter.",
-       "a": "dialogues/travel-hanoi-trip/04.mp3",
-       "d": 3.46
+       "a": "dialogues/travel-hanoi-trip/af_heart/04.mp3",
+       "d": 3.38,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/04.mp3",
+         "d": 3.38
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/04.mp3",
+         "d": 3.51
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/04.mp3",
+         "d": 3.79
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/04.mp3",
+         "d": 3.6
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/04.mp3",
+         "d": 3.55
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/04.mp3",
+         "d": 4.15
+        }
+       }
       },
       {
        "m": "The streets were **nar**row and {**crowd**ed|Crowded}, ↗ / and there were **mo**torbikes **ev**erywhere. ↘",
        "t": "The streets were narrow and crowded, and there were motorbikes everywhere.",
-       "a": "dialogues/travel-hanoi-trip/05.mp3",
-       "d": 3.61
+       "a": "dialogues/travel-hanoi-trip/af_heart/05.mp3",
+       "d": 3.64,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/05.mp3",
+         "d": 3.64
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/05.mp3",
+         "d": 3.8
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/05.mp3",
+         "d": 4.04
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/05.mp3",
+         "d": 3.85
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/05.mp3",
+         "d": 3.71
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/05.mp3",
+         "d": 4.33
+        }
+       }
       },
       {
        "m": "The **next** morning, ↗ / I **vis**ited the {**Tem**ple of **Lit**erature|Temple of Literature}, ↗ / which was **calm** and **beau**tiful. ↘",
        "t": "The next morning, I visited the Temple of Literature, which was calm and beautiful.",
-       "a": "dialogues/travel-hanoi-trip/06.mp3",
-       "d": 4.71
+       "a": "dialogues/travel-hanoi-trip/af_heart/06.mp3",
+       "d": 4.72,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/06.mp3",
+         "d": 4.72
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/06.mp3",
+         "d": 4.97
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/06.mp3",
+         "d": 5.44
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/06.mp3",
+         "d": 5.11
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/06.mp3",
+         "d": 4.7
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/06.mp3",
+         "d": 5.43
+        }
+       }
       },
       {
        "m": "In the **eve**ning, ↗ / I tried the **street** food, ↗ / and the {cui**sine**|cuisine} **blew** my **mind**. ↘",
        "t": "In the evening, I tried the street food, and the cuisine blew my mind.",
-       "a": "dialogues/travel-hanoi-trip/07.mp3",
-       "d": 4.11
+       "a": "dialogues/travel-hanoi-trip/af_heart/07.mp3",
+       "d": 4.31,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/07.mp3",
+         "d": 4.31
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/07.mp3",
+         "d": 4.45
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/07.mp3",
+         "d": 5.02
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/07.mp3",
+         "d": 4.46
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/07.mp3",
+         "d": 4.27
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/07.mp3",
+         "d": 4.66
+        }
+       }
       }
      ]
     },
@@ -234,14 +939,66 @@
       {
        "m": "{To be **hon**est|To be Honest}, ↗ / the **traf**fic was **scar**y at **first**. ↘",
        "t": "To be honest, the traffic was scary at first.",
-       "a": "dialogues/travel-hanoi-trip/08.mp3",
-       "d": 2.54
+       "a": "dialogues/travel-hanoi-trip/af_heart/08.mp3",
+       "d": 2.7,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/08.mp3",
+         "d": 2.7
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/08.mp3",
+         "d": 2.68
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/08.mp3",
+         "d": 2.93
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/08.mp3",
+         "d": 2.64
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/08.mp3",
+         "d": 2.7
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/08.mp3",
+         "d": 3.21
+        }
+       }
       },
       {
        "m": "But the **peo**ple were so **friend**ly / that I **want** to go **back** next **year**. ↘",
        "t": "But the people were so friendly that I want to go back next year.",
-       "a": "dialogues/travel-hanoi-trip/09.mp3",
-       "d": 3.44
+       "a": "dialogues/travel-hanoi-trip/af_heart/09.mp3",
+       "d": 3.45,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hanoi-trip/af_heart/09.mp3",
+         "d": 3.45
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hanoi-trip/af_bella/09.mp3",
+         "d": 3.62
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hanoi-trip/am_michael/09.mp3",
+         "d": 3.84
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hanoi-trip/am_fenrir/09.mp3",
+         "d": 3.73
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hanoi-trip/bf_emma/09.mp3",
+         "d": 3.45
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hanoi-trip/bm_george/09.mp3",
+         "d": 3.9
+        }
+       }
       }
      ]
     }
@@ -252,6 +1009,7 @@
    "topic": "Ẩm thực",
    "title": "Making pho at home",
    "desc": "Quy trình: Mike kể cách anh tự nấu phở bò ở nhà, từng bước một.",
+   "voice": "am_michael",
    "speakers": {
     "MIKE": "Mike"
    },
@@ -262,20 +1020,98 @@
       {
        "m": "**Pho** is my **fa**vorite **dish**, ↗ / so I **learned** to make it at **home**. ↘",
        "t": "Pho is my favorite dish, so I learned to make it at home.",
-       "a": "dialogues/food-pho-at-home/01.mp3",
-       "d": 3.78
+       "a": "dialogues/food-pho-at-home/am_michael/01.mp3",
+       "d": 3.77,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/01.mp3",
+         "d": 3.41
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/01.mp3",
+         "d": 3.43
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/01.mp3",
+         "d": 3.77
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/01.mp3",
+         "d": 3.53
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/01.mp3",
+         "d": 3.32
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/01.mp3",
+         "d": 3.9
+        }
+       }
       },
       {
        "m": "**First**, ↗ / I **char** an {**on**ion|onion} and some {**gin**ger|ginger} / over the **fire**. ↘",
        "t": "First, I char an onion and some ginger over the fire.",
-       "a": "dialogues/food-pho-at-home/02.mp3",
-       "d": 3.85
+       "a": "dialogues/food-pho-at-home/am_michael/02.mp3",
+       "d": 4.09,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/02.mp3",
+         "d": 3.68
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/02.mp3",
+         "d": 3.76
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/02.mp3",
+         "d": 4.09
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/02.mp3",
+         "d": 3.8
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/02.mp3",
+         "d": 3.7
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/02.mp3",
+         "d": 4.39
+        }
+       }
       },
       {
        "m": "Then I **toast** the **spic**es: ↗ / {**star an**ise|star anise}, ↗ / {**cin**namon|Cinnamon}, ↗ / and {**cloves**|cloves}. ↘",
        "t": "Then I toast the spices: star anise, cinnamon, and cloves.",
-       "a": "dialogues/food-pho-at-home/03.mp3",
-       "d": 4.05
+       "a": "dialogues/food-pho-at-home/am_michael/03.mp3",
+       "d": 4.68,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/03.mp3",
+         "d": 4.34
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/03.mp3",
+         "d": 4.4
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/03.mp3",
+         "d": 4.68
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/03.mp3",
+         "d": 4.35
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/03.mp3",
+         "d": 4.41
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/03.mp3",
+         "d": 4.75
+        }
+       }
       }
      ]
     },
@@ -285,20 +1121,98 @@
       {
        "m": "I put **ev**erything in a **big pot** / with **beef bones** and **wa**ter. ↘",
        "t": "I put everything in a big pot with beef bones and water.",
-       "a": "dialogues/food-pho-at-home/04.mp3",
-       "d": 3.48
+       "a": "dialogues/food-pho-at-home/am_michael/04.mp3",
+       "d": 3.64,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/04.mp3",
+         "d": 3.28
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/04.mp3",
+         "d": 3.36
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/04.mp3",
+         "d": 3.64
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/04.mp3",
+         "d": 3.51
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/04.mp3",
+         "d": 3.44
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/04.mp3",
+         "d": 3.97
+        }
+       }
       },
       {
        "m": "{**Af**ter **that**|And then / after that}, ↗ / I let it {**sim**mer|simmer} for about **six hours**. ↘",
        "t": "After that, I let it simmer for about six hours.",
-       "a": "dialogues/food-pho-at-home/05.mp3",
-       "d": 2.98
+       "a": "dialogues/food-pho-at-home/am_michael/05.mp3",
+       "d": 3.18,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/05.mp3",
+         "d": 2.93
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/05.mp3",
+         "d": 2.96
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/05.mp3",
+         "d": 3.18
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/05.mp3",
+         "d": 2.98
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/05.mp3",
+         "d": 3.08
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/05.mp3",
+         "d": 3.3
+        }
+       }
       },
       {
        "m": "**Near** the **end**, ↗ / I add {**fish** sauce|fish sauce} / and a **lit**tle **sug**ar. ↘",
        "t": "Near the end, I add fish sauce and a little sugar.",
-       "a": "dialogues/food-pho-at-home/06.mp3",
-       "d": 2.99
+       "a": "dialogues/food-pho-at-home/am_michael/06.mp3",
+       "d": 3.44,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/06.mp3",
+         "d": 3.3
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/06.mp3",
+         "d": 3.26
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/06.mp3",
+         "d": 3.44
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/06.mp3",
+         "d": 3.2
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/06.mp3",
+         "d": 3.36
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/06.mp3",
+         "d": 3.7
+        }
+       }
       }
      ]
     },
@@ -308,26 +1222,130 @@
       {
        "m": "To **serve** it, ↗ / I put {**rice noo**dles|rice noodles} and **thin** slices of **beef** / in a **bowl**. ↘",
        "t": "To serve it, I put rice noodles and thin slices of beef in a bowl.",
-       "a": "dialogues/food-pho-at-home/07.mp3",
-       "d": 4.51
+       "a": "dialogues/food-pho-at-home/am_michael/07.mp3",
+       "d": 4.86,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/07.mp3",
+         "d": 4.25
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/07.mp3",
+         "d": 4.53
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/07.mp3",
+         "d": 4.86
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/07.mp3",
+         "d": 4.69
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/07.mp3",
+         "d": 4.37
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/07.mp3",
+         "d": 5.04
+        }
+       }
       },
       {
        "m": "Then I pour the **hot** {**broth**|broth} on **top**. ↘",
        "t": "Then I pour the hot broth on top.",
-       "a": "dialogues/food-pho-at-home/08.mp3",
-       "d": 2.23
+       "a": "dialogues/food-pho-at-home/am_michael/08.mp3",
+       "d": 2.18,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/08.mp3",
+         "d": 1.98
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/08.mp3",
+         "d": 1.95
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/08.mp3",
+         "d": 2.18
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/08.mp3",
+         "d": 1.95
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/08.mp3",
+         "d": 2.0
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/08.mp3",
+         "d": 2.52
+        }
+       }
       },
       {
        "m": "It's {**gar**nished|Garnished} with {**ba**sil|Basil}, ↗ / {**bean** sprouts|bean sprouts}, ↗ / and a **slice** of {**lime**|lime}. ↘",
        "t": "It's garnished with basil, bean sprouts, and a slice of lime.",
-       "a": "dialogues/food-pho-at-home/09.mp3",
-       "d": 3.84
+       "a": "dialogues/food-pho-at-home/am_michael/09.mp3",
+       "d": 4.21,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/09.mp3",
+         "d": 3.81
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/09.mp3",
+         "d": 4.0
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/09.mp3",
+         "d": 4.21
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/09.mp3",
+         "d": 3.98
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/09.mp3",
+         "d": 3.77
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/09.mp3",
+         "d": 4.3
+        }
+       }
       },
       {
        "m": "It takes a **long** time, ↗ / but it's **to**tally {**worth** it|worth}. ↘",
        "t": "It takes a long time, but it's totally worth it.",
-       "a": "dialogues/food-pho-at-home/10.mp3",
-       "d": 2.72
+       "a": "dialogues/food-pho-at-home/am_michael/10.mp3",
+       "d": 2.88,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-pho-at-home/af_heart/10.mp3",
+         "d": 2.74
+        },
+        "af_bella": {
+         "a": "dialogues/food-pho-at-home/af_bella/10.mp3",
+         "d": 2.77
+        },
+        "am_michael": {
+         "a": "dialogues/food-pho-at-home/am_michael/10.mp3",
+         "d": 2.88
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-pho-at-home/am_fenrir/10.mp3",
+         "d": 2.67
+        },
+        "bf_emma": {
+         "a": "dialogues/food-pho-at-home/bf_emma/10.mp3",
+         "d": 2.97
+        },
+        "bm_george": {
+         "a": "dialogues/food-pho-at-home/bm_george/10.mp3",
+         "d": 3.31
+        }
+       }
       }
      ]
     }
@@ -338,6 +1356,7 @@
    "topic": "Ẩm thực",
    "title": "Food across Vietnam",
    "desc": "Mô tả và so sánh: Emma, sống ở Sài Gòn đã ba năm, giới thiệu món ăn ba miền Bắc, Trung, Nam.",
+   "voice": "af_bella",
    "speakers": {
     "EMMA": "Emma"
    },
@@ -348,14 +1367,66 @@
       {
        "m": "Vietnamese food is **ver**y **dif**ferent / from one {**re**gion|Region} to an**oth**er. ↘",
        "t": "Vietnamese food is very different from one region to another.",
-       "a": "dialogues/food-three-regions/01.mp3",
-       "d": 3.9
+       "a": "dialogues/food-three-regions/af_bella/01.mp3",
+       "d": 3.82,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/01.mp3",
+         "d": 3.73
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/01.mp3",
+         "d": 3.82
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/01.mp3",
+         "d": 4.09
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/01.mp3",
+         "d": 3.87
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/01.mp3",
+         "d": 3.76
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/01.mp3",
+         "d": 4.48
+        }
+       }
       },
       {
        "m": "The {**cli**mate|climate} changes a **lot** / from **north** to **south**, ↗ / and so does the **cook**ing. ↘",
        "t": "The climate changes a lot from north to south, and so does the cooking.",
-       "a": "dialogues/food-three-regions/02.mp3",
-       "d": 4.07
+       "a": "dialogues/food-three-regions/af_bella/02.mp3",
+       "d": 4.26,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/02.mp3",
+         "d": 4.17
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/02.mp3",
+         "d": 4.26
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/02.mp3",
+         "d": 4.73
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/02.mp3",
+         "d": 4.5
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/02.mp3",
+         "d": 4.32
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/02.mp3",
+         "d": 4.63
+        }
+       }
       }
      ]
     },
@@ -365,26 +1436,130 @@
       {
        "m": "In the {**north**ern **re**gions|northern regions}, ↗ / the food is {**mild**er|milder}, ↗ / with **few**er **spic**es. ↘",
        "t": "In the northern regions, the food is milder, with fewer spices.",
-       "a": "dialogues/food-three-regions/03.mp3",
-       "d": 4.02
+       "a": "dialogues/food-three-regions/af_bella/03.mp3",
+       "d": 4.18,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/03.mp3",
+         "d": 4.03
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/03.mp3",
+         "d": 4.18
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/03.mp3",
+         "d": 4.51
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/03.mp3",
+         "d": 4.11
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/03.mp3",
+         "d": 4.05
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/03.mp3",
+         "d": 4.43
+        }
+       }
       },
       {
        "m": "A **pop**ular **break**fast there / is {**stick**y **rice**|sticky rice} / with {**green on**ions|green onions}. ↘",
        "t": "A popular breakfast there is sticky rice with green onions.",
-       "a": "dialogues/food-three-regions/04.mp3",
-       "d": 3.48
+       "a": "dialogues/food-three-regions/af_bella/04.mp3",
+       "d": 4.04,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/04.mp3",
+         "d": 4.03
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/04.mp3",
+         "d": 4.04
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/04.mp3",
+         "d": 4.36
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/04.mp3",
+         "d": 4.11
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/04.mp3",
+         "d": 4.04
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/04.mp3",
+         "d": 4.41
+        }
+       }
       },
       {
        "m": "Food from the {**cen**tral **re**gions|center regions} / {is **known** to be **spic**ier|is known to be spicier}. ↘",
        "t": "Food from the central regions is known to be spicier.",
-       "a": "dialogues/food-three-regions/05.mp3",
-       "d": 3.31
+       "a": "dialogues/food-three-regions/af_bella/05.mp3",
+       "d": 3.29,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/05.mp3",
+         "d": 3.24
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/05.mp3",
+         "d": 3.29
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/05.mp3",
+         "d": 3.72
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/05.mp3",
+         "d": 3.38
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/05.mp3",
+         "d": 3.36
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/05.mp3",
+         "d": 3.92
+        }
+       }
       },
       {
        "m": "The **first** time I tried it, ↗ / I could {**bare**ly|barely} **fin**ish my **bowl**! ↘",
        "t": "The first time I tried it, I could barely finish my bowl!",
-       "a": "dialogues/food-three-regions/06.mp3",
-       "d": 3.32
+       "a": "dialogues/food-three-regions/af_bella/06.mp3",
+       "d": 3.32,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/06.mp3",
+         "d": 3.16
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/06.mp3",
+         "d": 3.32
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/06.mp3",
+         "d": 3.69
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/06.mp3",
+         "d": 3.4
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/06.mp3",
+         "d": 3.29
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/06.mp3",
+         "d": 3.81
+        }
+       }
       }
      ]
     },
@@ -394,20 +1569,98 @@
       {
        "m": "In the {**south**ern **re**gions|southern regions}, ↗ / dishes are **sweet**er, ↗ / and there's a **huge** {va**ri**ety|variety} of **fruit**. ↘",
        "t": "In the southern regions, dishes are sweeter, and there's a huge variety of fruit.",
-       "a": "dialogues/food-three-regions/07.mp3",
-       "d": 4.89
+       "a": "dialogues/food-three-regions/af_bella/07.mp3",
+       "d": 4.89,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/07.mp3",
+         "d": 4.77
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/07.mp3",
+         "d": 4.89
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/07.mp3",
+         "d": 5.15
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/07.mp3",
+         "d": 5.03
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/07.mp3",
+         "d": 4.63
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/07.mp3",
+         "d": 5.12
+        }
+       }
       },
       {
        "m": "My **fa**vorite is {**grilled pork**|Grill pork} / with {**ver**micelli **noo**dles|vermicelli noodles}, ↗ / {**mint**|mint}, ↗ / and **sweet** {**fish** sauce|fish sauce}. ↘",
        "t": "My favorite is grilled pork with vermicelli noodles, mint, and sweet fish sauce.",
-       "a": "dialogues/food-three-regions/08.mp3",
-       "d": 5.2
+       "a": "dialogues/food-three-regions/af_bella/08.mp3",
+       "d": 5.44,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/08.mp3",
+         "d": 5.29
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/08.mp3",
+         "d": 5.44
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/08.mp3",
+         "d": 5.71
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/08.mp3",
+         "d": 5.61
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/08.mp3",
+         "d": 5.15
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/08.mp3",
+         "d": 5.75
+        }
+       }
       },
       {
        "m": "At **home**, ↗ / most **fam**ilies cook by {**boil**ing|boiling} or {**steam**ing|steaming}, ↗ / not **fry**ing. ↘",
        "t": "At home, most families cook by boiling or steaming, not frying.",
-       "a": "dialogues/food-three-regions/09.mp3",
-       "d": 4.34
+       "a": "dialogues/food-three-regions/af_bella/09.mp3",
+       "d": 4.37,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/09.mp3",
+         "d": 4.25
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/09.mp3",
+         "d": 4.37
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/09.mp3",
+         "d": 4.54
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/09.mp3",
+         "d": 4.43
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/09.mp3",
+         "d": 4.21
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/09.mp3",
+         "d": 4.65
+        }
+       }
       }
      ]
     },
@@ -417,8 +1670,34 @@
       {
        "m": "{How**ev**er|However}, ↗ / wherever you **go**, ↗ / the food is **fresh** / and **real**ly {ap**peal**ing|appealing}. ↘",
        "t": "However, wherever you go, the food is fresh and really appealing.",
-       "a": "dialogues/food-three-regions/10.mp3",
-       "d": 3.91
+       "a": "dialogues/food-three-regions/af_bella/10.mp3",
+       "d": 4.36,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/food-three-regions/af_heart/10.mp3",
+         "d": 4.25
+        },
+        "af_bella": {
+         "a": "dialogues/food-three-regions/af_bella/10.mp3",
+         "d": 4.36
+        },
+        "am_michael": {
+         "a": "dialogues/food-three-regions/am_michael/10.mp3",
+         "d": 4.52
+        },
+        "am_fenrir": {
+         "a": "dialogues/food-three-regions/am_fenrir/10.mp3",
+         "d": 4.27
+        },
+        "bf_emma": {
+         "a": "dialogues/food-three-regions/bf_emma/10.mp3",
+         "d": 4.27
+        },
+        "bm_george": {
+         "a": "dialogues/food-three-regions/bm_george/10.mp3",
+         "d": 4.78
+        }
+       }
       }
      ]
     }
@@ -429,6 +1708,7 @@
    "topic": "Công việc",
    "title": "A recyclable pouch",
    "desc": "Mô tả sản phẩm: Sarah, kỹ sư bao bì, giới thiệu túi snack đơn vật liệu dễ tái chế tại một hội nghị.",
+   "voice": "af_heart",
    "speakers": {
     "SARAH": "Sarah"
    },
@@ -439,14 +1719,66 @@
       {
        "m": "At this year's packaging {**con**ference|conference}, ↗ / I'd like to show you our **new** re**cy**clable **pouch**. ↘",
        "t": "At this year's packaging conference, I'd like to show you our new recyclable pouch.",
-       "a": "dialogues/work-recyclable-pouch/01.mp3",
-       "d": 4.65
+       "a": "dialogues/work-recyclable-pouch/af_heart/01.mp3",
+       "d": 4.65,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/01.mp3",
+         "d": 4.65
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/01.mp3",
+         "d": 4.77
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/01.mp3",
+         "d": 5.32
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/01.mp3",
+         "d": 5.08
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/01.mp3",
+         "d": 4.69
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/01.mp3",
+         "d": 5.53
+        }
+       }
       },
       {
        "m": "Our **cus**tomers {re**quire**|require} packaging that is **eas**ier to re**cy**cle, ↗ / and the {**in**dustry|industry} is **chang**ing **fast**. ↘",
        "t": "Our customers require packaging that is easier to recycle, and the industry is changing fast.",
-       "a": "dialogues/work-recyclable-pouch/02.mp3",
-       "d": 5.81
+       "a": "dialogues/work-recyclable-pouch/af_heart/02.mp3",
+       "d": 5.81,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/02.mp3",
+         "d": 5.81
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/02.mp3",
+         "d": 6.16
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/02.mp3",
+         "d": 6.53
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/02.mp3",
+         "d": 6.13
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/02.mp3",
+         "d": 5.56
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/02.mp3",
+         "d": 6.71
+        }
+       }
       }
      ]
     },
@@ -456,20 +1788,98 @@
       {
        "m": "So we de**signed** a {**mon**o-ma**te**rial **struc**ture|mono-material structure}, ↗ / made from **on**ly **one** kind of **plas**tic. ↘",
        "t": "So we designed a mono-material structure, made from only one kind of plastic.",
-       "a": "dialogues/work-recyclable-pouch/03.mp3",
-       "d": 4.81
+       "a": "dialogues/work-recyclable-pouch/af_heart/03.mp3",
+       "d": 4.81,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/03.mp3",
+         "d": 4.81
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/03.mp3",
+         "d": 4.84
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/03.mp3",
+         "d": 5.34
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/03.mp3",
+         "d": 5.14
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/03.mp3",
+         "d": 4.73
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/03.mp3",
+         "d": 5.62
+        }
+       }
       },
       {
        "m": "The **hard**est part was the {**mois**ture **bar**rier|moisture barrier (WVTR)}, ↗ / because **snacks** go **stale** very **quick**ly. ↘",
        "t": "The hardest part was the moisture barrier, because snacks go stale very quickly.",
-       "a": "dialogues/work-recyclable-pouch/04.mp3",
-       "d": 4.36
+       "a": "dialogues/work-recyclable-pouch/af_heart/04.mp3",
+       "d": 4.36,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/04.mp3",
+         "d": 4.36
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/04.mp3",
+         "d": 4.5
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/04.mp3",
+         "d": 5.04
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/04.mp3",
+         "d": 4.69
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/04.mp3",
+         "d": 4.35
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/04.mp3",
+         "d": 5.16
+        }
+       }
       },
       {
        "m": "After **ma**ny **tests**, ↗ / we kept the **same** {**shelf** life|shelf life}: ↗ / **nine months**. ↘",
        "t": "After many tests, we kept the same shelf life: nine months.",
-       "a": "dialogues/work-recyclable-pouch/05.mp3",
-       "d": 3.65
+       "a": "dialogues/work-recyclable-pouch/af_heart/05.mp3",
+       "d": 3.93,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/05.mp3",
+         "d": 3.93
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/05.mp3",
+         "d": 4.09
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/05.mp3",
+         "d": 4.37
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/05.mp3",
+         "d": 4.07
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/05.mp3",
+         "d": 4.07
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/05.mp3",
+         "d": 4.37
+        }
+       }
       }
      ]
     },
@@ -479,20 +1889,98 @@
       {
        "m": "On the **press**, ↗ / we ad**just**ed the {**blade an**gle|blade angle} / to keep the **ink lay**er **e**ven. ↘",
        "t": "On the press, we adjusted the blade angle to keep the ink layer even.",
-       "a": "dialogues/work-recyclable-pouch/06.mp3",
-       "d": 4.1
+       "a": "dialogues/work-recyclable-pouch/af_heart/06.mp3",
+       "d": 4.25,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/06.mp3",
+         "d": 4.25
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/06.mp3",
+         "d": 4.41
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/06.mp3",
+         "d": 4.61
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/06.mp3",
+         "d": 4.53
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/06.mp3",
+         "d": 4.18
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/06.mp3",
+         "d": 4.9
+        }
+       }
       },
       {
        "m": "On the **pouch** machine, ↗ / we **keep** the **set**tings in the {**job mem**ory|recipe / job memory}, ↗ / so the **next** run starts **fast**er. ↘",
        "t": "On the pouch machine, we keep the settings in the job memory, so the next run starts faster.",
-       "a": "dialogues/work-recyclable-pouch/07.mp3",
-       "d": 5.37
+       "a": "dialogues/work-recyclable-pouch/af_heart/07.mp3",
+       "d": 5.41,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/07.mp3",
+         "d": 5.41
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/07.mp3",
+         "d": 5.53
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/07.mp3",
+         "d": 6.01
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/07.mp3",
+         "d": 5.78
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/07.mp3",
+         "d": 5.19
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/07.mp3",
+         "d": 5.75
+        }
+       }
       },
       {
        "m": "This film is **soft**er, ↗ / so we **check** the {**seal** in**teg**rity|seal integrity} / of **ev**ery **batch**, ↗ / and we do {one hundred **per**cent in**spec**tion|100% inspection} / with a **cam**era. ↘",
        "t": "This film is softer, so we check the seal integrity of every batch, and we do one hundred percent inspection with a camera.",
-       "a": "dialogues/work-recyclable-pouch/08.mp3",
-       "d": 7.3
+       "a": "dialogues/work-recyclable-pouch/af_heart/08.mp3",
+       "d": 7.79,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/08.mp3",
+         "d": 7.79
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/08.mp3",
+         "d": 8.15
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/08.mp3",
+         "d": 8.56
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/08.mp3",
+         "d": 8.49
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/08.mp3",
+         "d": 7.49
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/08.mp3",
+         "d": 8.36
+        }
+       }
       }
      ]
     },
@@ -502,14 +1990,66 @@
       {
        "m": "Our {a**nal**ysis|Analysis} shows a {sig**nif**icant|significant} **cut** / in our {**an**nual|annual} **waste**. ↘",
        "t": "Our analysis shows a significant cut in our annual waste.",
-       "a": "dialogues/work-recyclable-pouch/09.mp3",
-       "d": 3.49
+       "a": "dialogues/work-recyclable-pouch/af_heart/09.mp3",
+       "d": 3.5,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/09.mp3",
+         "d": 3.5
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/09.mp3",
+         "d": 3.66
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/09.mp3",
+         "d": 4.08
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/09.mp3",
+         "d": 3.82
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/09.mp3",
+         "d": 3.57
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/09.mp3",
+         "d": 4.08
+        }
+       }
       },
       {
        "m": "We be**lieve** this pouch has **great** {po**ten**tial|potential}, ↗ / and we're **hap**py to **send** you **sam**ples. ↘",
        "t": "We believe this pouch has great potential, and we're happy to send you samples.",
-       "a": "dialogues/work-recyclable-pouch/10.mp3",
-       "d": 4.33
+       "a": "dialogues/work-recyclable-pouch/af_heart/10.mp3",
+       "d": 4.33,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/work-recyclable-pouch/af_heart/10.mp3",
+         "d": 4.33
+        },
+        "af_bella": {
+         "a": "dialogues/work-recyclable-pouch/af_bella/10.mp3",
+         "d": 4.53
+        },
+        "am_michael": {
+         "a": "dialogues/work-recyclable-pouch/am_michael/10.mp3",
+         "d": 4.87
+        },
+        "am_fenrir": {
+         "a": "dialogues/work-recyclable-pouch/am_fenrir/10.mp3",
+         "d": 4.64
+        },
+        "bf_emma": {
+         "a": "dialogues/work-recyclable-pouch/bf_emma/10.mp3",
+         "d": 4.39
+        },
+        "bm_george": {
+         "a": "dialogues/work-recyclable-pouch/bm_george/10.mp3",
+         "d": 5.0
+        }
+       }
       }
      ]
     }
@@ -520,6 +2060,7 @@
    "topic": "Du lịch",
    "title": "A rainy day in Hue",
    "desc": "Kể trải nghiệm (kiểu IELTS Part 2): Anna kể một ngày mưa ở Huế, từ Đại Nội đến chuyến thuyền trên sông Hương.",
+   "voice": "af_bella",
    "speakers": {
     "ANNA": "Anna"
    },
@@ -530,14 +2071,66 @@
       {
        "m": "I'd like to **talk** about a **day** in **Hue**, ↗ / the **old roy**al **cap**ital of **Viet**nam. ↘",
        "t": "I'd like to talk about a day in Hue, the old royal capital of Vietnam.",
-       "a": "dialogues/travel-hue-rainy-day/01.mp3",
-       "d": 4.31
+       "a": "dialogues/travel-hue-rainy-day/af_bella/01.mp3",
+       "d": 4.31,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/01.mp3",
+         "d": 4.11
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/01.mp3",
+         "d": 4.31
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/01.mp3",
+         "d": 4.7
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/01.mp3",
+         "d": 4.51
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/01.mp3",
+         "d": 4.12
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/01.mp3",
+         "d": 5.05
+        }
+       }
       },
       {
        "m": "The morning we ar**rived**, ↗ / it was {**fog**gy|foggy} and {**cloud**y|cloudy}, ↗ / and the **air** felt **cool**. ↘",
        "t": "The morning we arrived, it was foggy and cloudy, and the air felt cool.",
-       "a": "dialogues/travel-hue-rainy-day/02.mp3",
-       "d": 4.29
+       "a": "dialogues/travel-hue-rainy-day/af_bella/02.mp3",
+       "d": 4.3,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/02.mp3",
+         "d": 4.07
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/02.mp3",
+         "d": 4.3
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/02.mp3",
+         "d": 4.5
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/02.mp3",
+         "d": 4.37
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/02.mp3",
+         "d": 4.05
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/02.mp3",
+         "d": 4.7
+        }
+       }
       }
      ]
     },
@@ -547,14 +2140,66 @@
       {
        "m": "We **start**ed at the **Im**perial **Cit**y, ↗ / an **old** {**pal**ace|palace} with **huge** {**arch**ways|archways}. ↘",
        "t": "We started at the Imperial City, an old palace with huge archways.",
-       "a": "dialogues/travel-hue-rainy-day/03.mp3",
-       "d": 4.22
+       "a": "dialogues/travel-hue-rainy-day/af_bella/03.mp3",
+       "d": 4.22,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/03.mp3",
+         "d": 4.13
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/03.mp3",
+         "d": 4.22
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/03.mp3",
+         "d": 4.61
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/03.mp3",
+         "d": 4.36
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/03.mp3",
+         "d": 4.09
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/03.mp3",
+         "d": 4.77
+        }
+       }
       },
       {
        "m": "I **loved** the {**roof or**naments|roof ornaments}: ↗ / **drag**ons made of **col**orful **glass** and **por**celain. ↘",
        "t": "I loved the roof ornaments: dragons made of colorful glass and porcelain.",
-       "a": "dialogues/travel-hue-rainy-day/04.mp3",
-       "d": 4.69
+       "a": "dialogues/travel-hue-rainy-day/af_bella/04.mp3",
+       "d": 4.69,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/04.mp3",
+         "d": 4.53
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/04.mp3",
+         "d": 4.69
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/04.mp3",
+         "d": 4.89
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/04.mp3",
+         "d": 4.64
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/04.mp3",
+         "d": 4.19
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/04.mp3",
+         "d": 4.91
+        }
+       }
       }
      ]
     },
@@ -564,26 +2209,130 @@
       {
        "m": "In the after**noon**, ↗ / we took a **boat** from {the **wood**en **pier**|the wooden pier} / along the **Per**fume **Riv**er. ↘",
        "t": "In the afternoon, we took a boat from the wooden pier along the Perfume River.",
-       "a": "dialogues/travel-hue-rainy-day/05.mp3",
-       "d": 4.38
+       "a": "dialogues/travel-hue-rainy-day/af_bella/05.mp3",
+       "d": 4.71,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/05.mp3",
+         "d": 4.4
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/05.mp3",
+         "d": 4.71
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/05.mp3",
+         "d": 4.83
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/05.mp3",
+         "d": 4.76
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/05.mp3",
+         "d": 4.4
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/05.mp3",
+         "d": 5.06
+        }
+       }
       },
       {
        "m": "Every**one** had to wear a {**life jack**et|Life jacket}, ↗ / because it was **pret**ty {**wind**y|windy} on the **wa**ter. ↘",
        "t": "Everyone had to wear a life jacket, because it was pretty windy on the water.",
-       "a": "dialogues/travel-hue-rainy-day/06.mp3",
-       "d": 4.24
+       "a": "dialogues/travel-hue-rainy-day/af_bella/06.mp3",
+       "d": 4.24,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/06.mp3",
+         "d": 4.17
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/06.mp3",
+         "d": 4.24
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/06.mp3",
+         "d": 4.6
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/06.mp3",
+         "d": 4.43
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/06.mp3",
+         "d": 4.32
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/06.mp3",
+         "d": 5.08
+        }
+       }
       },
       {
        "m": "At an **old pa**goda on the **hill**, ↗ / the air smelled of {**in**cense **sticks**|incense sticks}, ↗ / and the **bell** sounded **deep** and {**res**onant|resonant}. ↘",
        "t": "At an old pagoda on the hill, the air smelled of incense sticks, and the bell sounded deep and resonant.",
-       "a": "dialogues/travel-hue-rainy-day/07.mp3",
-       "d": 6.29
+       "a": "dialogues/travel-hue-rainy-day/af_bella/07.mp3",
+       "d": 6.29,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/07.mp3",
+         "d": 6.0
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/07.mp3",
+         "d": 6.29
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/07.mp3",
+         "d": 6.54
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/07.mp3",
+         "d": 6.53
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/07.mp3",
+         "d": 6.0
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/07.mp3",
+         "d": 6.92
+        }
+       }
       },
       {
        "m": "Then it **start**ed {**rain**ing|raining}, ↗ / so we **wait**ed in**side**, / next to a **lit**tle {**can**dle|candle}. ↘",
        "t": "Then it started raining, so we waited inside, next to a little candle.",
-       "a": "dialogues/travel-hue-rainy-day/08.mp3",
-       "d": 4.1
+       "a": "dialogues/travel-hue-rainy-day/af_bella/08.mp3",
+       "d": 4.2,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/08.mp3",
+         "d": 4.05
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/08.mp3",
+         "d": 4.2
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/08.mp3",
+         "d": 4.56
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/08.mp3",
+         "d": 4.37
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/08.mp3",
+         "d": 4.23
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/08.mp3",
+         "d": 4.64
+        }
+       }
       }
      ]
     },
@@ -593,14 +2342,66 @@
       {
        "m": "It was an {un**u**sual|unusual} trip, ↗ / but **one** of the **best** I've ever **had**. ↘",
        "t": "It was an unusual trip, but one of the best I've ever had.",
-       "a": "dialogues/travel-hue-rainy-day/09.mp3",
-       "d": 3.53
+       "a": "dialogues/travel-hue-rainy-day/af_bella/09.mp3",
+       "d": 3.53,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/09.mp3",
+         "d": 3.39
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/09.mp3",
+         "d": 3.53
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/09.mp3",
+         "d": 3.97
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/09.mp3",
+         "d": 3.56
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/09.mp3",
+         "d": 3.31
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/09.mp3",
+         "d": 3.93
+        }
+       }
       },
       {
        "m": "I'd **love** to go **back** / when it's {**sun**ny|sunny}. ↘",
        "t": "I'd love to go back when it's sunny.",
-       "a": "dialogues/travel-hue-rainy-day/10.mp3",
-       "d": 1.75
+       "a": "dialogues/travel-hue-rainy-day/af_bella/10.mp3",
+       "d": 2.04,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/travel-hue-rainy-day/af_heart/10.mp3",
+         "d": 2.08
+        },
+        "af_bella": {
+         "a": "dialogues/travel-hue-rainy-day/af_bella/10.mp3",
+         "d": 2.04
+        },
+        "am_michael": {
+         "a": "dialogues/travel-hue-rainy-day/am_michael/10.mp3",
+         "d": 2.33
+        },
+        "am_fenrir": {
+         "a": "dialogues/travel-hue-rainy-day/am_fenrir/10.mp3",
+         "d": 2.01
+        },
+        "bf_emma": {
+         "a": "dialogues/travel-hue-rainy-day/bf_emma/10.mp3",
+         "d": 2.26
+        },
+        "bm_george": {
+         "a": "dialogues/travel-hue-rainy-day/bm_george/10.mp3",
+         "d": 2.58
+        }
+       }
       }
      ]
     }
@@ -611,6 +2412,7 @@
    "topic": "Đời sống",
    "title": "English with a busy job",
    "desc": "Kể trải nghiệm: Mike kể cách anh vẫn học tiếng Anh mỗi ngày dù công việc rất bận.",
+   "voice": "am_michael",
    "speakers": {
     "MIKE": "Mike"
    },
@@ -621,20 +2423,98 @@
       {
        "m": "I'd like to **talk** about **how** I learn **Eng**lish / with a **full**-time **job**. ↘",
        "t": "I'd like to talk about how I learn English with a full-time job.",
-       "a": "dialogues/life-english-busy-job/01.mp3",
-       "d": 3.61
+       "a": "dialogues/life-english-busy-job/am_michael/01.mp3",
+       "d": 4.09,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/01.mp3",
+         "d": 3.69
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/01.mp3",
+         "d": 3.74
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/01.mp3",
+         "d": 4.09
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/01.mp3",
+         "d": 3.99
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/01.mp3",
+         "d": 3.74
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/01.mp3",
+         "d": 4.2
+        }
+       }
       },
       {
        "m": "{**Nor**mally|normally}, ↗ / I work **ten hours** a day, ↗ / so I used to **tell** myself / that {I had **no** time|I have no time}. ↘",
        "t": "Normally, I work ten hours a day, so I used to tell myself that I had no time.",
-       "a": "dialogues/life-english-busy-job/02.mp3",
-       "d": 5.46
+       "a": "dialogues/life-english-busy-job/am_michael/02.mp3",
+       "d": 5.8,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/02.mp3",
+         "d": 5.21
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/02.mp3",
+         "d": 5.4
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/02.mp3",
+         "d": 5.8
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/02.mp3",
+         "d": 5.73
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/02.mp3",
+         "d": 5.18
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/02.mp3",
+         "d": 5.76
+        }
+       }
       },
       {
        "m": "{Due to the **heav**y **work**load|due to heavy workload}, ↗ / I was {**get**ting ex**haust**ed|Getting exhausted}, ↗ / and I **stopped** studying for **months**. ↘",
        "t": "Due to the heavy workload, I was getting exhausted, and I stopped studying for months.",
-       "a": "dialogues/life-english-busy-job/03.mp3",
-       "d": 5.37
+       "a": "dialogues/life-english-busy-job/am_michael/03.mp3",
+       "d": 5.6,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/03.mp3",
+         "d": 4.88
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/03.mp3",
+         "d": 5.03
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/03.mp3",
+         "d": 5.6
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/03.mp3",
+         "d": 5.21
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/03.mp3",
+         "d": 4.85
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/03.mp3",
+         "d": 5.42
+        }
+       }
       }
      ]
     },
@@ -644,32 +2524,162 @@
       {
        "m": "But {**not** being **a**ble to|not being able to} under**stand** my **cus**tomers / was **real**ly em**bar**rassing. ↘",
        "t": "But not being able to understand my customers was really embarrassing.",
-       "a": "dialogues/life-english-busy-job/04.mp3",
-       "d": 4.45
+       "a": "dialogues/life-english-busy-job/am_michael/04.mp3",
+       "d": 4.44,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/04.mp3",
+         "d": 4.07
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/04.mp3",
+         "d": 4.08
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/04.mp3",
+         "d": 4.44
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/04.mp3",
+         "d": 4.27
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/04.mp3",
+         "d": 3.94
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/04.mp3",
+         "d": 4.61
+        }
+       }
       },
       {
        "m": "{Be**cause** of **that**|because of that}, ↗ / I de**cid**ed to study for just **fif**teen **min**utes / every **morn**ing. ↘",
        "t": "Because of that, I decided to study for just fifteen minutes every morning.",
-       "a": "dialogues/life-english-busy-job/05.mp3",
-       "d": 4.54
+       "a": "dialogues/life-english-busy-job/am_michael/05.mp3",
+       "d": 5.21,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/05.mp3",
+         "d": 4.34
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/05.mp3",
+         "d": 4.62
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/05.mp3",
+         "d": 5.21
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/05.mp3",
+         "d": 4.8
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/05.mp3",
+         "d": 4.42
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/05.mp3",
+         "d": 4.97
+        }
+       }
       },
       {
        "m": "I **fo**cus on {re**cep**tive **skills**|Receptive skills} **first**: ↗ / **lis**tening and **read**ing. ↘",
        "t": "I focus on receptive skills first: listening and reading.",
-       "a": "dialogues/life-english-busy-job/06.mp3",
-       "d": 3.98
+       "a": "dialogues/life-english-busy-job/am_michael/06.mp3",
+       "d": 3.98,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/06.mp3",
+         "d": 3.6
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/06.mp3",
+         "d": 3.7
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/06.mp3",
+         "d": 3.98
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/06.mp3",
+         "d": 3.69
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/06.mp3",
+         "d": 3.52
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/06.mp3",
+         "d": 4.42
+        }
+       }
       },
       {
        "m": "**Shad**owing helps me {com**pre**hend|comprehend} **na**tive speakers / at **nor**mal **speed**. ↘",
        "t": "Shadowing helps me comprehend native speakers at normal speed.",
-       "a": "dialogues/life-english-busy-job/07.mp3",
-       "d": 4.09
+       "a": "dialogues/life-english-busy-job/am_michael/07.mp3",
+       "d": 4.27,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/07.mp3",
+         "d": 3.8
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/07.mp3",
+         "d": 3.93
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/07.mp3",
+         "d": 4.27
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/07.mp3",
+         "d": 4.14
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/07.mp3",
+         "d": 3.91
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/07.mp3",
+         "d": 4.48
+        }
+       }
       },
       {
        "m": "It also {**keeps** my **brain**|Keep my brain} **ac**tive, ↗ / and {**boosts** my **en**ergy|Boost my energy} / before **work**. ↘",
        "t": "It also keeps my brain active, and boosts my energy before work.",
-       "a": "dialogues/life-english-busy-job/08.mp3",
-       "d": 4.67
+       "a": "dialogues/life-english-busy-job/am_michael/08.mp3",
+       "d": 4.96,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/08.mp3",
+         "d": 4.31
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/08.mp3",
+         "d": 4.44
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/08.mp3",
+         "d": 4.96
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/08.mp3",
+         "d": 4.57
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/08.mp3",
+         "d": 4.24
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/08.mp3",
+         "d": 4.9
+        }
+       }
       }
      ]
     },
@@ -679,20 +2689,98 @@
       {
        "m": "{I'm at the **point**|I'm at the point} / where I can **fol**low **most** meetings in **Eng**lish. ↘",
        "t": "I'm at the point where I can follow most meetings in English.",
-       "a": "dialogues/life-english-busy-job/09.mp3",
-       "d": 3.35
+       "a": "dialogues/life-english-busy-job/am_michael/09.mp3",
+       "d": 3.79,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/09.mp3",
+         "d": 3.36
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/09.mp3",
+         "d": 3.46
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/09.mp3",
+         "d": 3.79
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/09.mp3",
+         "d": 3.58
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/09.mp3",
+         "d": 3.3
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/09.mp3",
+         "d": 3.83
+        }
+       }
       },
       {
        "m": "My **goal** is to pass an {in**ter**mediate|intermediate} {e**xam**|exam} / by the **end** of next **year**. ↘",
        "t": "My goal is to pass an intermediate exam by the end of next year.",
-       "a": "dialogues/life-english-busy-job/10.mp3",
-       "d": 4.54
+       "a": "dialogues/life-english-busy-job/am_michael/10.mp3",
+       "d": 4.52,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/10.mp3",
+         "d": 4.1
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/10.mp3",
+         "d": 4.21
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/10.mp3",
+         "d": 4.52
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/10.mp3",
+         "d": 4.29
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/10.mp3",
+         "d": 4.01
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/10.mp3",
+         "d": 4.78
+        }
+       }
       },
       {
        "m": "{**That** about **sums** it up|That about sums up}. ↘",
        "t": "That about sums it up.",
-       "a": "dialogues/life-english-busy-job/11.mp3",
-       "d": 1.46
+       "a": "dialogues/life-english-busy-job/am_michael/11.mp3",
+       "d": 1.46,
+       "v": {
+        "af_heart": {
+         "a": "dialogues/life-english-busy-job/af_heart/11.mp3",
+         "d": 1.33
+        },
+        "af_bella": {
+         "a": "dialogues/life-english-busy-job/af_bella/11.mp3",
+         "d": 1.28
+        },
+        "am_michael": {
+         "a": "dialogues/life-english-busy-job/am_michael/11.mp3",
+         "d": 1.46
+        },
+        "am_fenrir": {
+         "a": "dialogues/life-english-busy-job/am_fenrir/11.mp3",
+         "d": 1.19
+        },
+        "bf_emma": {
+         "a": "dialogues/life-english-busy-job/bf_emma/11.mp3",
+         "d": 1.55
+        },
+        "bm_george": {
+         "a": "dialogues/life-english-busy-job/bm_george/11.mp3",
+         "d": 1.62
+        }
+       }
       }
      ]
     }
