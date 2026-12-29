@@ -274,6 +274,20 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
   /* ---------- Cụm hôm nay ---------- */
   .say-entry{margin-bottom:2px;}
+  .strand-row{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 2px;border:none;border-bottom:1px solid var(--border);background:none;font:inherit;text-align:left;color:var(--ink);cursor:pointer;}
+  .strand-row > .ic{flex:none;color:var(--lav-accent);}
+  .strand-main{flex:1;min-width:0;}
+  .strand-top{display:flex;justify-content:space-between;gap:8px;font-size:15px;font-weight:800;margin-bottom:5px;}
+  .strand-top span:last-child{flex:none;font-size:13px;font-weight:700;color:var(--ink-2);}
+  .strand-row.done .strand-top span:last-child{color:var(--mint-ink);}
+  .strand-next{display:inline-block;margin-top:5px;padding:1px 8px;border-radius:999px;background:var(--lav-100);color:var(--lav-ink);font-size:13px;font-weight:700;}
+  .strand-out{display:flex;align-items:center;gap:8px;padding-top:10px;font-size:14px;color:var(--ink-2);}
+  .strand-out > span{flex:1;min-width:0;}
+  .strand-out .speak-small{flex:none;white-space:nowrap;}
+  .strand-week .strand-row{cursor:default;min-height:44px;}
+  .talk-words{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 4px;}
+  .talk-word{padding:6px 12px;border-radius:12px;background:var(--lav-50);font-size:15px;font-weight:700;color:var(--ink);}
+  .talk-word small{display:block;font-size:13px;font-weight:500;color:var(--ink-2);}
   .say-list-link{display:block;margin:0 auto 10px;min-height:40px;padding:6px 12px;border:none;background:none;font:inherit;font-size:14px;font-weight:700;color:var(--lav-accent);text-decoration:underline;cursor:pointer;}
   .say-group{margin:14px 0 4px;font-size:14px;font-weight:800;color:var(--ink-2);}
   .say-row{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;min-height:52px;padding:8px 2px;border:none;border-bottom:1px solid var(--border);background:none;font:inherit;text-align:left;color:var(--ink);cursor:pointer;}
@@ -675,6 +689,13 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   <section id="view-quiz" class="view">
     <div id="quizSetupCard">
       <div class="view-title">Luyện tập</div>
+      <div class="card" id="strandCard">
+        <h3>4 phần hôm nay</h3>
+        <p class="card-sub">Chia đều thời gian, mỗi phần 5 phút. Bấm vào phần nào để luyện phần đó.</p>
+        <div id="strandRows"></div>
+        <div class="strand-out"><span>Nghe, đọc ngoài app</span><button class="speak-small" onclick="addOutside('ti',-5)" aria-label="Bớt 5 phút nghe, đọc ngoài app">−5</button><button class="speak-small" onclick="addOutside('ti',5)">+5 phút</button></div>
+        <div class="strand-out"><span>Nói, viết ngoài app</span><button class="speak-small" onclick="addOutside('to',-5)" aria-label="Bớt 5 phút nói, viết ngoài app">−5</button><button class="speak-small" onclick="addOutside('to',5)">+5 phút</button></div>
+      </div>
       <button class="btn btn-soft btn-block say-entry" onclick="openSay(true)"><svg class="ic"><use href="#i-mic"/></svg><span class="say-entry-text">Cụm hôm nay: luyện nói<small id="sayEntryStats"></small></span></button>
       <button class="say-list-link" onclick="openSayList()">Xem danh sách cụm đã luyện</button>
       <button class="btn btn-soft btn-block say-entry" style="margin-bottom:14px;" onclick="openDlgList()"><svg class="ic"><use href="#i-volume"/></svg><span class="say-entry-text">Shadowing: bài mô tả<small id="dlgEntryStats"></small></span></button>
@@ -780,6 +801,8 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       <div class="stats-bars" id="statsBars" role="img" aria-label="Số thẻ đã học mỗi ngày trong 7 ngày gần nhất"></div>
       <div class="stats-days" id="statsDays"></div>
       <div class="stats-sum" id="statsSum"></div>
+      <div class="weak-title">4 phần trong 7 ngày</div>
+      <div class="strand-week" id="strandWeek"></div>
       <div id="statsWeak"></div>
     </div>
     <div class="card">
@@ -1045,6 +1068,26 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <div class="modal-actions" style="justify-content:space-between;">
       <button class="btn btn-outline" onclick="closeSay()">Để sau</button>
       <button class="btn btn-primary" id="sayNextBtn" onclick="sayGoNext()">Xong</button>
+    </div>
+  </div>
+</div>
+
+<!-- Nói theo chủ đề: 3 lần nói cùng một câu chuyện (xem phần NÓI THEO CHỦ ĐỀ trong script) -->
+<div class="modal-overlay" id="talkOverlay" onclick="if(event.target===this) closeTalk()">
+  <div class="modal say-modal">
+    <div class="say-top"><span class="say-tag" id="talkTag"></span><span id="talkGroup"></span></div>
+    <h3 id="talkTitle"></h3>
+    <p class="muted say-hint" id="talkHint"></p>
+    <div class="talk-words" id="talkWords"></div>
+    <div class="say-count" id="talkCount"></div>
+    <p class="muted" id="talkNote" style="margin:4px 0 0;" aria-live="polite"></p>
+    <div class="speak-actions" id="talkTakes"></div>
+    <div class="modal-actions" style="justify-content:space-between;">
+      <button class="btn btn-outline" onclick="closeTalk()">Đóng</button>
+      <span class="dlg-play">
+        <button class="speak-small" id="talkSwapBtn" onclick="talkSwap()">Đổi chủ đề</button>
+        <button class="btn btn-primary" id="talkMainBtn" onclick="talkMain()"></button>
+      </span>
     </div>
   </div>
 </div>
@@ -1398,7 +1441,7 @@ function switchView(name){
   // Quay lại tab Học: giữ nguyên lượt đang học dở (chỉ tạo lượt mới khi chưa có thẻ nào)
   if(name==='flashcard'){ if(fcList.length) applyDataToUI(); else refreshFlashcard(); }
   if(name==='overview') renderOverview();
-  if(name==='quiz'){ refreshQuizCategoryOptions(); renderSayEntry(); renderDlgEntry(); }
+  if(name==='quiz'){ refreshQuizCategoryOptions(); renderSayEntry(); renderDlgEntry(); renderStrands(); }
   if(name==='settings') renderStatPills();
 }
 
@@ -1472,7 +1515,9 @@ let otherLog = {};
 function logDay(k){
   const a = studyLog[k], b = otherLog[k];
   if(!a && !b) return null;
-  return {c: (a ? a.c : 0) + (b ? b.c : 0), q: (a ? a.q : 0) + (b ? b.q : 0), qok: (a ? a.qok : 0) + (b ? b.qok : 0)};
+  const r = {c: (a ? a.c : 0) + (b ? b.c : 0), q: (a ? a.q : 0) + (b ? b.q : 0), qok: (a ? a.qok : 0) + (b ? b.qok : 0)};
+  STRANDS.forEach(s=>{ r[s.k] = ((a && a[s.k]) || 0) + ((b && b[s.k]) || 0); });
+  return r;
 }
 function todayLog(){ return logDay(localDay(new Date())) || {c:0, q:0, qok:0}; }
 /* kind 'card' = đánh dấu một thẻ; 'quiz' = trả lời một câu (ok = đúng/sai) */
@@ -1481,15 +1526,61 @@ function logActivity(kind, ok){
   const before = todayLog().c;      // tính cả phần của máy khác
   e.c++;
   if(kind === 'quiz'){ e.q++; if(ok) e.qok++; }
-  saveStudyLog();
-  scheduleProgressPush();
-  renderToday();
+  addStrand('ts', Math.min(30, (Date.now() - lastStudyAt) / 1000));   // lưu nhật ký, hẹn đồng bộ và vẽ lại luôn trong này
+  lastStudyAt = Date.now();
   if(before === 0){ const cur = streakInfo().cur; if(STREAK_MILESTONES.includes(cur)) showToast(`Chuỗi ${cur} ngày liên tiếp!`); }
   if(before < dailyGoal && todayLog().c >= dailyGoal) onGoalReached();
 }
 function unlogActivity(){
   const e = studyLog[localDay(new Date())];
   if(e && e.c > 0){ e.c--; saveStudyLog(); scheduleProgressPush(); renderToday(); }
+}
+/* ---- Bốn phần (Four Strands của Paul Nation; anh Phúc, 2026-12-29): thời gian học nên chia đều cho
+   ti = nghe hiểu, to = nói ý của mình, ts = học từ và ngữ pháp, tf = luyện trôi chảy.
+   Số GIÂY mỗi ngày nằm ngay trong nhật ký studyLog[ngày] (cạnh c, q, qok) nên đồng bộ và cộng giữa các máy như nhật ký;
+   ngày cũ không có các trường này thì tính là 0. App tự đo:
+   - ts: mỗi thẻ / câu hỏi / Cụm hôm nay tính thời gian từ lượt trước, tối đa 30 giây; Shadowing chế độ Lặp lại;
+   - ti: Shadowing chế độ Nghe cả bài;  - tf: chế độ Shadow, và lần 2, 3 của Nói theo chủ đề;
+   - to: lần 1 của Nói theo chủ đề. Học ngoài app thì cộng tay 5 phút (addOutside).
+   Chuỗi ngày và mục tiêu số thẻ không đổi: vẫn chỉ tính theo c. */
+const STRANDS = [
+  {k:'ti', name:'Nghe hiểu', icon:'i-volume', go(){ setDlgMode('listen'); openDlgList(); }},
+  {k:'to', name:'Nói ý của mình', icon:'i-mic', go(){ openTalk(); }},
+  {k:'ts', name:'Học từ và ngữ pháp', icon:'i-cards', go(){ switchView('flashcard'); }},
+  {k:'tf', name:'Luyện trôi chảy', icon:'i-wave', go(){ setDlgMode('shadow'); openDlgList(); }},
+];
+const STRAND_GOAL = 5 * 60;      // giây mỗi phần mỗi ngày
+let lastStudyAt = Date.now();
+function strandsDone(){ const t = todayLog(); return STRANDS.every(s=>(t[s.k] || 0) >= STRAND_GOAL); }
+function addStrand(k, sec){
+  const day = localDay(new Date()), before = strandsDone();
+  const e = studyLog[day] || (studyLog[day] = {c:0, q:0, qok:0});
+  e[k] = Math.max(0, (e[k] || 0) + Math.round(sec));
+  saveStudyLog();
+  scheduleProgressPush();
+  renderToday();
+  if(!before && strandsDone()){ showToast('Đủ cả 4 phần hôm nay!'); launchConfetti(); }
+}
+function addOutside(k, min){ addStrand(k, min * 60); }
+function strandRow(s, sec, goal, extra, tag){
+  return `<${tag} class="strand-row${sec >= goal ? ' done' : ''}"${tag === 'button' ? ` onclick="STRANDS.find(s=>s.k==='${s.k}').go()"` : ''}>
+    <svg class="ic"><use href="#${s.icon}"/></svg>
+    <span class="strand-main"><span class="strand-top"><span>${s.name}</span><span>${extra}</span></span>
+      <span class="session-bar" style="display:block;"><span class="session-fill" style="display:block;width:${Math.min(100, sec / goal * 100)}%"></span></span>
+      ${s.next ? '<span class="strand-next">Nên làm tiếp</span>' : ''}</span></${tag}>`;
+}
+function renderStrands(){
+  const t = todayLog();
+  const low = STRANDS.reduce((a, s)=>(t[s.k] || 0) < (t[a.k] || 0) ? s : a);   // phần ít nhất hôm nay
+  document.getElementById('strandRows').innerHTML = STRANDS.map(s=>{
+    const sec = t[s.k] || 0;
+    return strandRow({...s, next: s === low && sec < STRAND_GOAL}, sec, STRAND_GOAL, `${Math.floor(sec / 60)} / ${STRAND_GOAL / 60} phút`, 'button');
+  }).join('');
+  const week = Object.fromEntries(STRANDS.map(s=>[s.k, 0]));
+  for(let i=0; i<7; i++){ const d = new Date(); d.setDate(d.getDate() - i); const e = logDay(localDay(d)); if(e) STRANDS.forEach(s=>{ week[s.k] += e[s.k]; }); }
+  const sum = STRANDS.reduce((a, s)=>a + week[s.k], 0);
+  document.getElementById('strandWeek').innerHTML = STRANDS.map(s=>
+    strandRow(s, week[s.k], sum || 1, `${Math.round(week[s.k] / 60)} phút · ${sum ? Math.round(week[s.k] / sum * 100) : 0}%`, 'div')).join('');
 }
 function dayNum(d){ return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
 function keyDayNum(k){ const [y, m, d] = k.split('-').map(Number); return Math.round(Date.UTC(y, m-1, d) / 864e5); }
@@ -1585,6 +1676,7 @@ function renderToday(){
   if(sub) sub.textContent = `Chuỗi hiện tại: ${s.cur} ngày · Dài nhất: ${s.best} ngày`;
   setSegActive('goalSeg', dailyGoal);
   renderStats();
+  renderStrands();
 }
 const WEEKDAY = ['CN','T2','T3','T4','T5','T6','T7'];
 function renderStats(){
@@ -1652,6 +1744,7 @@ function applyProgressDoc(data){
       const e = perDevice[dev] || {};
       const o = others[day] || (others[day] = {c:0, q:0, qok:0});
       o.c += e.c || 0; o.q += e.q || 0; o.qok += e.qok || 0;
+      STRANDS.forEach(s=>{ o[s.k] = (o[s.k] || 0) + (e[s.k] || 0); });
     });
   });
   otherLog = others;
@@ -1667,7 +1760,8 @@ function progressReconcilePatch(data){
   const mine = {};
   Object.keys(studyLog).forEach(day=>{
     const c = cloudLog[day] && cloudLog[day][deviceId];
-    if(!c || c.c !== studyLog[day].c || c.q !== studyLog[day].q || c.qok !== studyLog[day].qok) mine[day] = {[deviceId]: studyLog[day]};
+    if(!c || c.c !== studyLog[day].c || c.q !== studyLog[day].q || c.qok !== studyLog[day].qok
+      || STRANDS.some(s=>(c[s.k] || 0) !== (studyLog[day][s.k] || 0))) mine[day] = {[deviceId]: studyLog[day]};
   });
   const today = dayNum(new Date());
   Object.keys(cloudLog).forEach(day=>{ if(today - keyDayNum(day) > 400) mine[day] = firebase.firestore.FieldValue.delete(); });
@@ -2174,7 +2268,7 @@ function playBeep(){
    hay bỏ: trên iPhone, lần nói đầu sau khi mở micro bộ nghe mức âm hay báo sai (quá nhỏ hoặc 0) dù bản ghi vẫn có tiếng,
    trước đây bản ghi đó bị bỏ và hiện "Chưa ghi được giọng bạn" (anh Phúc, 2026-11-07).
    Bộ nghe mức âm không hoạt động (ctx bị treo hoặc luôn báo 0) thì không phát hiện được lúc nào nói xong: ghi trọn giveUpMs. */
-function recordTurn(giveUpMs, capMs, cb){
+function recordTurn(giveUpMs, capMs, cb, silenceMs = 1500){
   const {stream, analyser} = sessionMic, ctx = speakCtx;
   const buf = analyser ? new Float32Array(analyser.fftSize) : null;
   let blind = !analyser || (ctx && ctx.state && ctx.state !== 'running');   // không đo được mức âm
@@ -2208,9 +2302,10 @@ function recordTurn(giveUpMs, capMs, cb){
         if(!heard && loud > thr){ heard = true; lastVoice = Math.max(lastVoice, loudT); }   // kể cả khi nói từ khung đầu tiên
       }
     }
-    if(blind ? t > giveUpMs : ((heard && t - lastVoice > 1500) || (!heard && t > giveUpMs) || t > capMs)){ try{ rec.stop(); }catch(e){} }
+    if(blind ? t > giveUpMs : ((heard && t - lastVoice > silenceMs) || (!heard && t > giveUpMs) || t > capMs)){ try{ rec.stop(); }catch(e){} }
   }, 50);
   const handle = {
+    finish: ()=>{ try{ if(rec.state !== 'inactive') rec.stop(); }catch(e){} },   // dừng sớm nhưng giữ bản ghi
     cancel: ()=>{ cancelled = true; clearInterval(poll); try{ if(rec.state !== 'inactive') rec.stop(); }catch(e){} },
   };
   speakRecording = handle;
@@ -4472,6 +4567,7 @@ function dlgStart(from, to, mode){
         dlgCur = -1; dlgHighlight();
         setDlgStatus('Đến lượt bạn nhắc lại...');
       } else gap = i + 1 >= to ? 0 : dlgFlat[i + 1].li === x.li ? 350 : 700;   // nghỉ ngắn trong một lượt lời / đoạn văn, dài hơn khi đổi người / sang đoạn mới
+      addStrand({listen:'ti', repeat:'ts', shadow:'tf'}[mode], dlgClipOf(x.s).d / rate + gap / 1000);
       dlgTimer = setTimeout(()=>step(i + 1), gap);
     });
   };
@@ -4537,6 +4633,168 @@ function dlgSpeak(text, done){
   const g = setTimeout(()=>{ try{ speechSynthesis.cancel(); }catch(e){} end(); }, text.length * 100 / u.rate + 3000);
   u.onend = u.onerror = end;
   speechSynthesis.speak(u);
+}
+
+/* ============================================================
+   NÓI THEO CHỦ ĐỀ (anh Phúc, 2026-12-29): phần "Nói ý của mình" và "Luyện trôi chảy" của Four Strands
+   Một chủ đề, nói 3 lần với giờ ngắn dần (bài tập 4/3/2 của Nation, rút còn một nửa: 2:00, 1:30, 1:00). Lần 1 tìm ý nên
+   tính vào "to"; lần 2 và 3 nói lại chuyện đã quen, nhanh hơn, nên tính vào "tf". Mỗi chủ đề kèm 4 từ đã học để cố dùng.
+   Bản ghi chỉ nằm trong bộ nhớ, đóng cửa sổ là mất. Tắt ghi âm hoặc không có micro thì vẫn chạy đồng hồ và tính giờ;
+   có ghi âm mà không nghe thấy tiếng thì không tính. Đóng giữa chừng thì lần đó không tính.
+============================================================ */
+const TALK_ROUNDS = [120, 90, 60];
+const TALK_PICK_KEY = 'tkmb_talk_pick';     // {day, i}: chủ đề hôm nay trên máy này, nói đủ 3 lần thì bỏ để lần sau ra chủ đề mới
+const TALK_WORK_CATS = ['Công việc','In ống đồng','Flexo CI','Ghép màng','Trục in & Pre-press','Làm túi','Mực & dung môi','Vật liệu','Thương mại'];
+const TALK_TOPICS = [
+  ['Công việc', 'Explain how your factory makes a stand-up pouch.', 'Kể lần lượt các bước, từ in màng đến làm ra túi.'],
+  ['Công việc', 'Introduce your company to a new customer.', 'Công ty làm gì, bán cho ai, điểm mạnh là gì.'],
+  ['Công việc', 'Describe a normal working day.', 'Sáng làm gì, chiều làm gì, việc nào mất thời gian nhất.'],
+  ['Công việc', 'Tell me about a problem at work and how you solved it.', 'Chuyện gì xảy ra, bạn đã làm gì, kết quả ra sao.'],
+  ['Công việc', 'A customer wants the order one week earlier. What do you say?', 'Giải thích tình hình, đưa ra 1–2 cách giải quyết.'],
+  ['Công việc', 'Explain how your team plans production for the week.', 'Cần thông tin gì, ai tham gia, khi kế hoạch thay đổi thì sao.'],
+  ['Công việc', 'How can a factory reduce waste?', 'Nêu 2–3 cách, mỗi cách một ví dụ.'],
+  ['Công việc', 'Show a visitor around the printing area.', 'Khách đang đi cạnh bạn: chỉ cho họ thấy gì, giải thích gì.'],
+  ['Đời sống', 'Describe your favorite place at home.', 'Ở đâu, trông thế nào, bạn làm gì ở đó.'],
+  ['Đời sống', 'What do you do to relax after work?', 'Kể một buổi tối bình thường và vì sao bạn thích.'],
+  ['Đời sống', 'Talk about a habit you want to change.', 'Thói quen gì, vì sao muốn đổi, bạn sẽ bắt đầu thế nào.'],
+  ['Đời sống', 'Describe a person who has helped you a lot.', 'Người đó là ai, đã giúp gì, bạn học được gì.'],
+  ['Đời sống', 'How do you learn English when you are busy?', 'Học lúc nào, học gì, điều gì khó nhất.'],
+  ['Đời sống', 'What is the most useful thing you bought recently?', 'Món gì, vì sao mua, dùng thế nào.'],
+  ['Du lịch', 'Describe a trip you remember well.', 'Đi đâu, với ai, chuyện gì đáng nhớ nhất.'],
+  ['Du lịch', 'There is a problem with your hotel room. Talk to the receptionist.', 'Nói vấn đề là gì và bạn muốn họ làm gì.'],
+  ['Du lịch', 'Recommend a city in Vietnam to a foreign visitor.', 'Nên đi đâu, ăn gì, đi mùa nào.'],
+  ['Du lịch', 'Talk about a time when your travel plans changed.', 'Kế hoạch ban đầu, chuyện gì xảy ra, bạn xử lý ra sao.'],
+  ['Ẩm thực', 'Explain how to cook a dish you like.', 'Nguyên liệu, các bước, mẹo để ngon hơn.'],
+  ['Ẩm thực', 'Describe a restaurant you often go to.', 'Ở đâu, món nào ngon, vì sao bạn quay lại.'],
+  ['Ẩm thực', 'Compare food in the north and the south of Vietnam.', 'Khác nhau ở vị, ở món; bạn thích bên nào hơn.'],
+  ['Quan điểm', 'Describe a skill you would like to learn.', 'Kỹ năng gì, vì sao cần, định học thế nào.'],
+  ['Quan điểm', 'Do you prefer working alone or in a team? Why?', 'Chọn một bên, nêu 2 lý do và một ví dụ.'],
+  ['Quan điểm', 'Describe something useful you learned from a mistake.', 'Lỗi gì, hậu quả ra sao, giờ bạn làm khác thế nào.'],
+];
+let talkI = 0, talkWords = [], talkRound = 0, talkPhase = 'ready', talkMsg = '', talkTakes = [], talkTimer = null, talkEnd = null, talkPlaying = -1;
+
+function fmtClock(sec){ sec = Math.max(0, Math.ceil(sec)); return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`; }
+/* 4 từ đã học: chủ đề công việc lấy từ các chủ đề từ vựng của xưởng, còn lại lấy từ vựng thường ngày */
+function talkPickWords(){
+  const work = TALK_TOPICS[talkI][0] === 'Công việc';
+  const known = DATA.filter(d=>d.type === 'vocab' && (d.status === 'da_nho' || d.status === 'trung_binh') && String(d.meaning || '').trim());
+  const fit = known.filter(d=>TALK_WORK_CATS.includes(d.category) === work);
+  talkWords = shuffleArr(fit.length >= 4 ? fit : known).slice(0, 4);
+}
+function talkNewTopic(){
+  let i;
+  do{ i = Math.floor(Math.random() * TALK_TOPICS.length); }while(i === talkI);
+  talkI = i;
+  safeSet(TALK_PICK_KEY, JSON.stringify({day: localDay(new Date()), i}));
+}
+function talkClearTakes(){ talkTakes.forEach(u=>{ if(u) URL.revokeObjectURL(u); }); talkTakes = []; talkPlaying = -1; }
+function openTalk(){
+  stopSpeaking(); clearTakes(); talkClearTakes();
+  let p = null;
+  try{ p = JSON.parse(safeGet(TALK_PICK_KEY) || 'null'); }catch(e){}
+  if(p && p.day === localDay(new Date()) && TALK_TOPICS[p.i]) talkI = p.i; else talkNewTopic();
+  talkPickWords();
+  talkRound = 0; talkPhase = 'ready'; talkMsg = '';
+  renderTalk();
+  document.getElementById('talkOverlay').classList.add('show');
+}
+function closeTalk(){
+  clearInterval(talkTimer); talkEnd = null;
+  stopSpeaking(); talkClearTakes();
+  document.getElementById('talkOverlay').classList.remove('show');
+}
+function talkSwap(){ talkNewTopic(); talkPickWords(); talkMsg = ''; renderTalk(); }
+function renderTalk(){
+  const [group, title, hint] = TALK_TOPICS[talkI], over = talkRound >= TALK_ROUNDS.length;
+  document.getElementById('talkTag').textContent = over ? 'Xong 3 lần' : `Lần ${talkRound + 1}/${TALK_ROUNDS.length}`;
+  document.getElementById('talkGroup').textContent = group;
+  document.getElementById('talkTitle').textContent = title;
+  document.getElementById('talkHint').textContent = hint;
+  document.getElementById('talkWords').innerHTML = talkWords.map(d=>`<span class="talk-word">${escapeHtml(d.term)}<small>${escapeHtml(d.meaning)}</small></span>`).join('');
+  if(talkPhase !== 'run') document.getElementById('talkCount').textContent = over ? '' : fmtClock(TALK_ROUNDS[talkRound]);
+  document.getElementById('talkNote').textContent = talkMsg || (over ? 'Nghe lại lần 1 và lần 3 xem lần nào trôi chảy hơn.'
+    : talkPhase === 'wait' ? 'Đang mở micro...'
+    : talkPhase === 'save' ? 'Đang lưu bản ghi...'
+    : talkPhase === 'run' ? 'Cứ nói tiếp, sai cũng không sao.'
+    : talkRound === 0 ? 'Nghĩ ý khoảng 30 giây rồi bấm Bắt đầu. Cố dùng vài từ ở trên.'
+    : 'Kể lại đúng chuyện đó, gọn và nhanh hơn lần trước.');
+  document.getElementById('talkTakes').innerHTML = talkPhase === 'ready' ? talkTakes.map((u, k)=>u
+    ? `<button class="speak-small" onclick="talkPlay(${k})"><svg class="ic"><use href="#i-volume"/></svg>${talkPlaying === k ? 'Dừng' : `Nghe lần ${k + 1}`}</button>` : '').join('') : '';
+  document.getElementById('talkSwapBtn').style.display = talkRound === 0 && talkPhase === 'ready' ? '' : 'none';
+  const b = document.getElementById('talkMainBtn');
+  b.textContent = over ? 'Xong' : talkPhase === 'run' ? 'Dừng' : 'Bắt đầu';
+  b.disabled = talkPhase === 'wait' || talkPhase === 'save';
+}
+function talkMain(){
+  if(talkRound >= TALK_ROUNDS.length){ closeTalk(); return; }
+  if(talkPhase === 'run'){ if(talkEnd) talkEnd(); return; }
+  if(talkPhase !== 'ready') return;
+  stopSpeaking();
+  talkMsg = ''; talkPlaying = -1;
+  const run = speakRun;
+  if(!(speakRecordOn && micSupported())){ talkGo(run, false); return; }
+  unlockMyAudio(); makeMicContext();               // phải gọi ngay trong cú chạm (xem makeMicContext)
+  talkPhase = 'wait'; renderTalk();
+  acquireMic().then(r=>{
+    if(run !== speakRun){ setMicOn(false); return; }
+    if(!r.ok){ talkMsg = 'Không dùng được micro nên lần này không ghi âm. Cứ nói to nhé.'; talkGo(run, false); return; }
+    playBeep().then(()=>{ if(run !== speakRun){ setMicOn(false); return; } talkGo(run, true); });
+  });
+}
+function talkGo(run, record){
+  const cap = TALK_ROUNDS[talkRound], t0 = performance.now();
+  const spent = ()=>Math.min(cap, (performance.now() - t0) / 1000);
+  talkPhase = 'run';
+  renderTalk();
+  const tick = ()=>{
+    if(run !== speakRun){ clearInterval(talkTimer); return; }
+    document.getElementById('talkCount').textContent = fmtClock(cap - spent());
+    if(!record && spent() >= cap) talkEnd();
+  };
+  clearInterval(talkTimer);
+  talkTimer = setInterval(tick, 250);
+  tick();
+  if(!record){ talkEnd = ()=>talkFinish(spent(), null); return; }
+  recordTurn(cap * 1000, cap * 1000, (blob, sure)=>{
+    const sec = spent();
+    clearInterval(talkTimer); talkEnd = null;
+    setMicOn(false);
+    if(run !== speakRun) return;
+    const notHeard = ()=>{ talkPhase = 'ready'; talkMsg = 'Chưa ghi được giọng bạn nên lần này không tính. Hãy thử lại.'; renderTalk(); };
+    if(!blob){ notHeard(); return; }
+    talkPhase = 'save'; renderTalk();
+    normalizeTake(blob).then(r=>{
+      if(run !== speakRun) return;
+      if(!sure && !r.voice){ notHeard(); return; }
+      talkFinish(sec, URL.createObjectURL(r.blob));
+    });
+  }, Infinity);                                    // nghỉ để nghĩ ý giữa chừng không làm dừng ghi
+  talkEnd = ()=>{ if(speakRecording) speakRecording.finish(); };
+}
+function talkFinish(sec, url){
+  clearInterval(talkTimer); talkEnd = null;
+  talkTakes[talkRound] = url;
+  const k = talkRound === 0 ? 'to' : 'tf';
+  talkRound++;
+  talkPhase = 'ready'; talkMsg = '';
+  if(talkRound >= TALK_ROUNDS.length) safeSet(TALK_PICK_KEY, '');
+  renderTalk();
+  addStrand(k, sec);
+}
+function talkPlay(k){
+  const again = talkPlaying === k;
+  stopSpeaking();
+  talkPlaying = again ? -1 : k;
+  renderTalk();
+  if(again) return;
+  const a = myAudioEl || (myAudioEl = new Audio());
+  const end = ()=>{ if(talkPlaying === k && myAudio === a){ myAudio = null; talkPlaying = -1; renderTalk(); } };
+  a.muted = false;
+  a.src = talkTakes[k];
+  a.defaultPlaybackRate = a.playbackRate = 1;
+  myAudio = a;
+  a.onended = a.onerror = end;
+  a.play().catch(end);
 }
 
 /* ============================================================
