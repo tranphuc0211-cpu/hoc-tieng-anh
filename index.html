@@ -73,7 +73,8 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .top-btn{position:relative;width:46px;height:46px;flex:none;padding:0;border:none;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;}
   .top-btn:disabled{opacity:.45;cursor:default;}
   /* Chữ cái / chữ số khổng lồ làm nền: chỉ để trang trí, không nhận chạm */
-  .big-glyph{position:absolute;font-weight:800;line-height:1;letter-spacing:-.06em;color:var(--t-deep);pointer-events:none;user-select:none;-webkit-user-select:none;}
+  .big-glyph{position:absolute;color:var(--t-deep);pointer-events:none;user-select:none;-webkit-user-select:none;}
+  .big-glyph svg{display:block;width:100%;height:100%;overflow:visible;fill:currentColor;}
 
   /* ---------- Khung app: thanh điều hướng kính nổi ở dưới ---------- */
   .bottom-nav{position:fixed;left:12px;right:12px;bottom:var(--nav-gap);z-index:30;max-width:520px;height:var(--nav-h);margin:0 auto;padding:4px;border-radius:999px;}
@@ -149,7 +150,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .field input,.field select,.field textarea{width:100%;}
 
   /* ---------- Tab Học: màu chủ đề phủ kín, không cuộn trang ---------- */
-  body[data-view="flashcard"]{background:var(--t-bg);color:var(--t-ink);transition:background-color .25s;}
+  body[data-view="flashcard"]{background:var(--t-bg);color:var(--t-ink);}
   body[data-view="flashcard"] main{padding:0;}
   #flashcardStage{display:flex;flex-direction:column;overflow-x:clip;min-height:calc(100vh - var(--nav-all));min-height:calc(100dvh - var(--nav-all));}
   #flashcardStage[data-mode="cards"]{height:calc(100vh - var(--nav-all));height:calc(100dvh - var(--nav-all));min-height:0;}
@@ -194,7 +195,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .flip-wrap:active{cursor:grabbing;}
   .fc-sheet{position:absolute;inset:0;overflow:hidden;background:var(--t-bg);transition:border-radius .2s, box-shadow .2s;}
   .flip-wrap.drag .fc-sheet{border-radius:32px;box-shadow:var(--shadow-lg);}
-  .fc-sheet .big-glyph{left:-.055em;top:-.28em;font-size:min(620px, 158vw, 96vh);}
+  .fc-sheet .big-glyph{left:16px;right:16px;top:calc(var(--fc-top) + 6px);height:52%;}
   .flip-inner{position:absolute;inset:var(--fc-top) 0 0;transition:transform .5s;transform-style:preserve-3d;}
   .flip-wrap.flipped .flip-inner{transform:rotateY(180deg);}
   .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;padding:0 24px 20px;text-align:left;color:var(--t-ink);overflow:hidden;}
@@ -267,7 +268,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   /* ---------- Cụm hôm nay ---------- */
   .hero{position:relative;overflow:hidden;margin:-16px -16px 10px;padding:22px 20px 18px;min-height:262px;display:flex;flex-direction:column;background:var(--t-bg);--t-bg:#BDE3EA;--t-deep:#A3D5DF;color:var(--ink);}
   .hero > *{position:relative;}
-  .hero > .big-glyph{position:absolute;right:-.02em;top:-.1em;font-size:360px;}
+  .hero > .big-glyph{position:absolute;right:18px;top:20px;bottom:20px;width:62%;}
   .hero-text{margin:auto 0 0;padding-top:12px;font-size:26px;font-weight:700;line-height:1.2;letter-spacing:-.015em;}
   .today-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
   .today-strip > *{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:none;border-radius:999px;background:rgba(255,255,255,.66);color:var(--ink);font:inherit;font-size:15px;font-weight:700;white-space:nowrap;}
@@ -324,7 +325,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .dlg-full{align-items:stretch;background:var(--t-bg);}
   .dlg-full .dlg-page{position:relative;width:100%;max-width:640px;height:100vh;height:100dvh;margin:0 auto;display:flex;flex-direction:column;overflow:hidden;background:var(--t-bg);color:var(--t-ink);}
   .dlg-page > *{position:relative;}
-  .dlg-page > .big-glyph{position:absolute;right:-.02em;top:36%;font-size:min(520px, 130vw);opacity:.6;}
+  .dlg-page > .big-glyph{position:absolute;right:20px;left:20px;top:38%;height:36%;opacity:.6;}
   .dlg-opts{flex:none;margin:0 14px 8px;padding:14px 16px;border-radius:26px;background:rgba(255,255,255,.72);font-size:15px;max-height:46vh;overflow-y:auto;}
   .dlg-opts[hidden]{display:none;}
   .dlg-opts p{margin:0 0 8px;}
@@ -406,11 +407,11 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .ov-head.topic .view-title{position:absolute;left:16px;right:120px;bottom:10px;}
   .ov-head.topic #ovBack{margin-right:auto;}
   .ov-head.topic .top-btn{background:rgba(255,255,255,.66);color:var(--t-ink);}
-  .ov-head .big-glyph{display:none;right:64px;bottom:-.2em;font-size:190px;}
+  .ov-head .big-glyph{display:none;right:78px;top:16px;bottom:14px;width:50%;}
   .ov-head.topic .big-glyph{display:block;}
   #ovBack .ic{transform:scaleX(-1);}
   .topic-tile{position:relative;overflow:hidden;min-height:114px;padding:14px 16px;border:none;border-radius:26px;background:var(--t-bg);color:var(--t-ink);display:flex;flex-direction:column;justify-content:space-between;font:inherit;text-align:left;cursor:pointer;}
-  .topic-tile .big-glyph{right:12px;bottom:-.1em;font-size:116px;}
+  .topic-tile .big-glyph{right:14px;bottom:14px;width:60%;height:76px;}
   .topic-tile b{position:relative;font-size:19px;font-weight:700;line-height:1.2;letter-spacing:-.01em;}
   .topic-tile span:last-child{position:relative;font-size:15px;font-weight:500;}
   .topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:2px;}
@@ -513,7 +514,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   }
 
   @media (prefers-reduced-motion: reduce){
-    .flip-inner, .flip-wrap, .fc-sheet, .stack-ghost, .session-fill, body{transition:none !important;}
+    .flip-inner, .flip-wrap, .fc-sheet, .stack-ghost, .session-fill{transition:none !important;}
     .anim-shake, .anim-pop, .anim-slot-in, .anim-slot-shake, .modal{animation:none !important;}
   }
 </style>
@@ -1455,6 +1456,25 @@ function topicOf(d){ return d.type === 'grammar' && !String(d.category || '').tr
 function topicVars(t){ return `--t-bg:${t.bg};--t-deep:${t.deep};--t-ink:${t.ink};--t-ink2:${t.ink2}`; }
 function paintTopic(el, t){ [['bg',t.bg],['deep',t.deep],['ink',t.ink],['ink2',t.ink2]].forEach(([k, v])=>el.style.setProperty('--t-' + k, v)); }
 /* Chữ cái đầu làm nền: giữ nguyên hoa/thường của từ, bỏ qua dấu câu đứng trước */
+/* Vẽ chữ lớn bằng SVG có khung đúng bằng nét chữ (đo bằng canvas), nên chữ hoa, chữ có dấu hay có đuôi đều hiện trọn,
+   không phụ thuộc phông của máy. align: vị trí trong ô (preserveAspectRatio). */
+let glyphCtx = null;
+const glyphCache = {};
+function glyphSvg(ch, align){
+  if(!ch) return '';
+  const key = ch + align;
+  if(glyphCache[key]) return glyphCache[key];
+  const fam = getComputedStyle(document.body).fontFamily;
+  glyphCtx = glyphCtx || document.createElement('canvas').getContext('2d');
+  let x = 0, y = 145, w = 110 * ch.length, h = 145;      // phòng khi máy không đo được
+  if(glyphCtx){
+    glyphCtx.font = `800 200px ${fam}`;
+    const m = glyphCtx.measureText(ch);
+    if(m.actualBoundingBoxAscent > 0){ x = m.actualBoundingBoxLeft; y = m.actualBoundingBoxAscent; w = x + m.actualBoundingBoxRight; h = y + m.actualBoundingBoxDescent; }
+  }
+  return glyphCache[key] = `<svg viewBox="0 0 ${w.toFixed(1)} ${h.toFixed(1)}" preserveAspectRatio="${align}"><text x="${x.toFixed(1)}" y="${y.toFixed(1)}" style="font:800 200px ${escapeHtml(fam)}">${ch}</text></svg>`;
+}
+function setGlyph(id, ch, align){ document.getElementById(id).innerHTML = glyphSvg(String(ch), align); }
 function firstGlyph(text){ const m = String(text || '').match(/[\p{L}\p{N}]/u); return m ? m[0] : ''; }
 /* Màu thanh trình duyệt khớp phần trên cùng của màn đang mở */
 function updateThemeColor(){
@@ -1597,7 +1617,7 @@ function renderStrands(){
     return `<button class="part-row${next ? ' next' : ''}" onclick="STRANDS.find(s=>s.k==='${s.k}').go()"><b>${s.name}${next ? '<small>Nên làm tiếp</small>' : ''}</b><span>${Math.floor(sec / 60)}/${STRAND_GOAL / 60} phút</span></button>`;
   }).join('');
   const min = Math.floor(STRANDS.reduce((a, s)=>a + (t[s.k] || 0), 0) / 60);
-  document.getElementById('heroGlyph').textContent = min;
+  setGlyph('heroGlyph', min, 'xMaxYMid');
   document.getElementById('heroText').innerHTML = `${min} trong ${STRANDS.length * STRAND_GOAL / 60} phút<br>hôm nay`;
   const week = Object.fromEntries(STRANDS.map(s=>[s.k, 0]));
   for(let i=0; i<7; i++){ const d = new Date(); d.setDate(d.getDate() - i); const e = logDay(localDay(d)); if(e) STRANDS.forEach(s=>{ week[s.k] += e[s.k]; }); }
@@ -1991,7 +2011,7 @@ function renderFlashcard(){
   fcTopicNow = topicOf(item);
   paintTopic(document.body, fcTopicNow);
   updateThemeColor();
-  document.getElementById('fcGlyph').textContent = firstGlyph(vi ? item.meaning : item.term);
+  setGlyph('fcGlyph', firstGlyph(vi ? item.meaning : item.term), 'xMinYMin');
   const [next] = fcUpcoming(1), ghost = document.getElementById('fcGhost');
   ghost.style.display = next ? '' : 'none';
   if(next) ghost.style.background = topicOf(next).bg;
@@ -3332,7 +3352,7 @@ function ovCloseTopic(){
   ovOpenTopic('');
 }
 function topicTile(k, name, n, t){
-  return `<button class="topic-tile" style="${topicVars(t)}" onclick="ovOpenTopic('${k}')"><span class="big-glyph" aria-hidden="true">${firstGlyph(name)}</span><b>${escapeHtml(name)}</b><span>${n} từ</span></button>`;
+  return `<button class="topic-tile" style="${topicVars(t)}" onclick="ovOpenTopic('${k}')"><span class="big-glyph" aria-hidden="true">${glyphSvg(firstGlyph(name), 'xMaxYMax')}</span><b>${escapeHtml(name)}</b><span>${n} từ</span></button>`;
 }
 function renderOverview(){
   fillCategorySelect(document.getElementById('ovCategory'));
@@ -3346,7 +3366,7 @@ function renderOverview(){
   const head = document.getElementById('ovHead');
   head.classList.toggle('topic', !!g);
   if(g) paintTopic(head, g);
-  document.getElementById('ovGlyph').textContent = g ? firstGlyph(g.name) : '';
+  setGlyph('ovGlyph', g ? firstGlyph(g.name) : '', 'xMaxYMid');
   document.getElementById('ovTitle').textContent = g ? g.name : ovGroup === 'all' ? 'Tất cả' : 'Danh sách';
   document.getElementById('ovBack').style.display = tiles ? 'none' : '';
   const topicsEl = document.getElementById('ovTopics');
@@ -4374,7 +4394,7 @@ function dlgHighlight(scroll){
     el.classList.toggle('now', k === dlgCur);
     if(scroll && k === dlgCur) el.parentNode.closest('.dlg-lines').scrollTo({top: el.offsetTop - 60, behavior: reducedMotion() ? 'auto' : 'smooth'});
   });
-  document.getElementById('dlgGlyph').textContent = dlgSel + 1;
+  setGlyph('dlgGlyph', dlgSel + 1, 'xMaxYMid');
   document.getElementById('dlgPos').textContent = `Câu ${dlgSel + 1} trong ${dlgFlat.length}`;
 }
 function renderDlgMode(){
