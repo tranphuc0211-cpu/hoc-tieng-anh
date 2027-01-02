@@ -208,6 +208,9 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .term,.meaning{font-weight:800;letter-spacing:-.03em;line-height:1.1;white-space:pre-line;overflow-wrap:break-word;}
   .term{font-size:calc(58px * var(--fs, 1));margin-bottom:8px;}
   .meaning{font-size:max(17px, calc(46px * var(--fs, 1)));line-height:1.14;margin-bottom:12px;}
+  /* Hình của nghĩa (mặt sau). Cao bao nhiêu do fitFaces() tính theo chỗ còn trống */
+  .fc-pic{display:block;height:var(--pic, 96px);aspect-ratio:1;box-sizing:border-box;padding:8px;margin-bottom:12px;border-radius:24px;background:#fff;object-fit:contain;pointer-events:none;}
+  .fc-pic[hidden]{display:none;}
   .term-back{font-size:20px;font-weight:700;line-height:1.25;color:var(--t-ink2);margin-bottom:6px;overflow-wrap:break-word;}
   .phonetic{font-size:20px;color:var(--t-ink2);margin-bottom:18px;overflow-wrap:break-word;}
   .example{font-size:max(15px, calc(25px * var(--fs, 1)));font-weight:600;line-height:1.32;letter-spacing:-.01em;white-space:pre-line;overflow-wrap:break-word;}
@@ -610,6 +613,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
             </div>
             <div class="face back">
               <div class="face-body">
+                <img class="fc-pic" id="fcPic" alt="" hidden>
                 <div class="term-back" id="fcTermBack"></div>
                 <div class="meaning" id="fcMeaningBack"></div>
                 <div class="phonetic" id="fcPhoneticBack" style="display:none;"></div>
@@ -822,6 +826,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       <h3>Dọn dẹp</h3>
       <button class="setting-btn" onclick="dedupeData()"><svg class="ic"><use href="#i-copy"/></svg><span>Dọn từ trùng lặp</span><svg class="ic chevron"><use href="#i-chevron"/></svg></button>
     </div>
+    <p class="muted" style="text-align:center;">Hình trên thẻ: tác giả Sergio Palao, nguồn ARASAAC (arasaac.org), giấy phép CC BY-NC-SA, thuộc Chính quyền Aragón (Tây Ban Nha).</p>
   </section>
 
 </main>
@@ -2033,8 +2038,26 @@ function renderFlashcard(){
   [1,2,3,4].forEach(g=>{ document.getElementById('fcIvl'+g).textContent = fsrsDaysText(pv[g].days); });
   fcFlipped = false;
   document.getElementById('fcFlipWrap').classList.remove('flipped');
+  setCardPic(item);
   fitFaces();
   cardPrefetch(item);
+}
+/* ---- Hình của nghĩa ở mặt sau thẻ (anh Phúc, 2027-01-02: "gắn hình ảnh của nghĩa đó để tôi nhớ") ----
+   images/cards.json = {pics: {từ viết thường: số hình}}, hình là images/<số>.png lấy từ ARASAAC (CC BY-NC-SA, phải ghi nguồn:
+   xem cuối Cài đặt). Từ nào không có hình rõ nghĩa thì không có trong danh sách và thẻ hiện như cũ. */
+let cardPics = null;
+fetch('images/cards.json').then(r=>r.ok ? r.json() : null).then(j=>{
+  cardPics = (j && j.pics) || null;
+  const item = fcList[fcIndex];
+  if(item && document.body.dataset.view === 'flashcard'){ setCardPic(item); fitFaces(); }
+}).catch(()=>{});
+function setCardPic(item){
+  const img = document.getElementById('fcPic');
+  const id = cardPics && item.type === 'vocab' && cardPics[String(item.term).replace(/\s+/g,' ').trim().toLowerCase()];
+  img.onerror = ()=>{ img.removeAttribute('src'); img.hidden = true; fitFaces(); };
+  img.removeAttribute('src');
+  if(id) img.src = 'images/' + id + '.png';
+  img.hidden = !id;
 }
 /* Chữ to nhất có thể mà cả nội dung vẫn nằm trong thẻ: giảm dần --fs tới khi vừa cả chiều cao lẫn chiều ngang */
 function fitFaces(){
@@ -2043,13 +2066,27 @@ function fitFaces(){
     // Nghĩa / ví dụ dài: bắt đầu từ cỡ nhỏ hơn cho dễ đọc, rồi mới thu tiếp nếu chưa vừa
     const len = body.querySelector('.term, .meaning').textContent.length + (body.querySelector('.example') || {textContent:''}).textContent.length / 2;
     let f = len > 140 ? .5 : len > 80 ? .65 : len > 45 ? .82 : 1;
-    const over = ()=>body.offsetHeight > face.clientHeight - pad - 8 || body.scrollWidth > body.clientWidth + 1;
+    const room = ()=>face.clientHeight - pad - 8 - body.offsetHeight;
+    const over = ()=>room() < 0 || body.scrollWidth > body.clientWidth + 1;
+    const shrink = min=>{
+      let s = f;
+      face.style.setProperty('--fs', s);
+      while(s > min && over()){
+        s -= 0.05;
+        face.style.setProperty('--fs', s.toFixed(2));
+      }
+    };
     face.classList.remove('tiny');
-    face.style.setProperty('--fs', f);
-    while(f > 0.32 && over()){
-      f -= 0.05;
-      face.style.setProperty('--fs', f.toFixed(2));
+    // Hình: chừa sẵn 96px, chữ thu tới 0.5 mà vẫn chật thì bỏ hình; vừa rồi thì hình lớn thêm vào chỗ còn trống
+    const pic = face.querySelector('.fc-pic[src]');
+    if(pic){
+      pic.hidden = false;
+      pic.style.setProperty('--pic', '96px');
+      shrink(0.5);
+      if(over()) pic.hidden = true;
+      else pic.style.setProperty('--pic', Math.min(220, 96 + room()) + 'px');
     }
+    if(!pic || pic.hidden) shrink(0.32);
     if(over()) face.classList.add('tiny');   // bài ngữ pháp rất dài trên màn hình thấp
   });
 }
